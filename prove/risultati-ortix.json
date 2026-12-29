@@ -1,0 +1,1014 @@
+[
+ {
+  "i": 0,
+  "cercato": "Piazza Matteotti 26 Perugia",
+  "numero": "26",
+  "esatto": [
+   "Piazza Giacomo Matteotti 26",
+   "88 m · Indirizzo",
+   "Piazza Giacomo Matteotti 26, Perugia (PG)"
+  ],
+  "punto": [
+   43.11096,
+   12.38978
+  ],
+  "risultati": [
+   [
+    "Piazza Giacomo Matteotti 26",
+    "88 m · Indirizzo",
+    "Piazza Giacomo Matteotti 26, Perugia (PG)"
+   ],
+   [
+    "Piazza Giacomo Matteotti 26",
+    "103,6 km · Indirizzo",
+    "Piazza Giacomo Matteotti 26, Potenza Picena"
+   ]
+  ]
+ },
+ {
+  "i": 1,
+  "cercato": "via benedetto croce 65 Perugia",
+  "numero": "65",
+  "esatto": [
+   "Via Benedetto Croce 65",
+   "8,0 km · Indirizzo",
+   "Via Benedetto Croce 65, Perugia (PG)"
+  ],
+  "punto": [
+   43.17706,
+   12.4282
+  ],
+  "risultati": [
+   [
+    "Via Benedetto Croce 65",
+    "8,0 km · Indirizzo",
+    "Via Benedetto Croce 65, Perugia (PG)"
+   ],
+   [
+    "Via Benedetto Croce 65",
+    "141,3 km · Indirizzo",
+    "Via Benedetto Croce 65, Rome, Lazio, 00142"
+   ]
+  ]
+ },
+ {
+  "i": 2,
+  "cercato": "Via Dell' Ala 15/D Perugia",
+  "numero": "15d",
+  "esatto": [
+   "Via dell'Ala 15/D",
+   "5,1 km · Indirizzo",
+   "Via dell'Ala 15/D, Perugia (PG)"
+  ],
+  "punto": [
+   43.13118,
+   12.44768
+  ],
+  "risultati": [
+   [
+    "Via dell'Ala 15/D",
+    "5,1 km · Indirizzo",
+    "Via dell'Ala 15/D, Perugia (PG)"
+   ],
+   [
+    "Farmacia Bolli 1833",
+    "5,1 km · Farmacia",
+    "Via dell'Ala 15d, Perugia, Umbria, 06134, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 3,
+  "cercato": "Via Bellini 36 Perugia",
+  "numero": "36",
+  "esatto": [
+   "Via Vincenzo Bellini 36",
+   "4,7 km · Indirizzo",
+   "Via Vincenzo Bellini 36, Perugia (PG)"
+  ],
+  "punto": [
+   43.08309,
+   12.34681
+  ],
+  "risultati": [
+   [
+    "Via Vincenzo Bellini 36",
+    "4,7 km · Indirizzo",
+    "Via Vincenzo Bellini 36, Perugia (PG)"
+   ],
+   [
+    "Via Vincenzo Bellini 36",
+    "119,7 km · Indirizzo",
+    "Via Vincenzo Bellini 36, Firenze"
+   ]
+  ]
+ },
+ {
+  "i": 4,
+  "cercato": "Via della Cooperativa 5 Perugia",
+  "numero": "5",
+  "esatto": [
+   "Via della Cooperativa 5",
+   "15,2 km · Indirizzo",
+   "Via della Cooperativa 5, Perugia (PG)"
+  ],
+  "punto": [
+   43.05482,
+   12.22058
+  ],
+  "risultati": [
+   [
+    "Via della Cooperativa 5",
+    "15,2 km · Indirizzo",
+    "Via della Cooperativa 5, Perugia (PG)"
+   ],
+   [
+    "Via C'Impanzi 5",
+    "4,3 km · Indirizzo",
+    "Via C'Impanzi 5, Perugia (PG)"
+   ]
+  ]
+ },
+ {
+  "i": 5,
+  "cercato": "Via Della Pallotta 5/O Perugia",
+  "numero": "5o",
+  "esatto": [
+   "Via della Pallotta 5/O",
+   "1,4 km · Indirizzo",
+   "Via della Pallotta 5/O, Perugia (PG)"
+  ],
+  "punto": [
+   43.0981,
+   12.38778
+  ],
+  "risultati": [
+   [
+    "Via della Pallotta 5/O",
+    "1,4 km · Indirizzo",
+    "Via della Pallotta 5/O, Perugia (PG)"
+   ],
+   [
+    "Farmacia Comunale Afas 1",
+    "1,4 km · Farmacia",
+    "Via della Pallotta 5, Perugia, Umbria, 06126, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 6,
+  "cercato": "Strada Ponte Felcino - Ponte Pattoli 11/L Perugia",
+  "numero": "11l",
+  "esatto": [
+   "Strada Ponte Felcino-ponte Pattoli 11/L",
+   "6,2 km · Indirizzo",
+   "Strada Ponte Felcino-ponte Pattoli 11/L, Perugia (PG)"
+  ],
+  "punto": [
+   43.14331,
+   12.45306
+  ],
+  "risultati": [
+   [
+    "Strada Ponte Felcino-ponte Pattoli 11/L",
+    "6,2 km · Indirizzo",
+    "Strada Ponte Felcino-ponte Pattoli 11/L, Perugia (PG)"
+   ],
+   [
+    "AFAS 9 PERUGIA",
+    "217 m · Farmacia",
+    "Strada Ponte Felcino - Ponte Pattoli, 11/L, 06077 PERUGIA"
+   ]
+  ]
+ },
+ {
+  "i": 7,
+  "cercato": "Strada Trasimeno Ovest 159z18 Perugia",
+  "numero": "18",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Strada Trasimeno Ovest",
+    "2,3 km · Indirizzo",
+    "Strada Trasimeno Ovest, Perugia (PG)"
+   ],
+   [
+    "Strada Trasimeno Ovest 7",
+    "2,3 km · Indirizzo",
+    "Strada Trasimeno Ovest 7, Perugia"
+   ]
+  ]
+ },
+ {
+  "i": 8,
+  "cercato": "Via Italo Balbo 72/b Itri",
+  "numero": "72b",
+  "esatto": [
+   "Via Italo Balbo 72b",
+   "223,0 km · Indirizzo",
+   "Via Italo Balbo 72b, Itri, Lazio"
+  ],
+  "punto": [
+   41.289799,
+   13.526182
+  ],
+  "risultati": [
+   [
+    "Via Italo Balbo 72b",
+    "223,0 km · Indirizzo",
+    "Via Italo Balbo 72b, Itri, Lazio"
+   ]
+  ]
+ },
+ {
+  "i": 9,
+  "cercato": "Piazza Incoronazione 21 Itri",
+  "numero": "21",
+  "esatto": [
+   "Piazza Incoronazione 21",
+   "223,1 km · Indirizzo",
+   "Piazza Incoronazione 21, Itri (LT)"
+  ],
+  "punto": [
+   41.291,
+   13.53136
+  ],
+  "risultati": [
+   [
+    "Piazza Incoronazione 21",
+    "223,1 km · Indirizzo",
+    "Piazza Incoronazione 21, Itri (LT)"
+   ],
+   [
+    "Farmacia Centrale",
+    "223,1 km · Farmacia",
+    "Piazza Incoronazione 21, Itri, Lazio, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 10,
+  "cercato": "Via Reginaldo Binni 6 Monsampolo del Tronto",
+  "numero": "6",
+  "esatto": [
+   "Via Riginaldo Binni 6",
+   "116,3 km · Indirizzo",
+   "Via Riginaldo Binni 6, Monsampolo del Tronto (AP)"
+  ],
+  "punto": [
+   42.89811,
+   13.79131
+  ],
+  "risultati": [
+   [
+    "Via Riginaldo Binni 6",
+    "116,3 km · Indirizzo",
+    "Via Riginaldo Binni 6, Monsampolo del Tronto (AP)"
+   ],
+   [
+    "Strada Perugia-San Marco (Rotatoria Walter Binni)",
+    "2,8 km · Platform"
+   ]
+  ]
+ },
+ {
+  "i": 11,
+  "cercato": "Via NINO BIXIO 8 Monsampolo del Tronto",
+  "numero": "8",
+  "esatto": [
+   "Via Nino Bixio 8",
+   "118,2 km · Indirizzo",
+   "Via Nino Bixio 8, Monsampolo del Tronto (AP)"
+  ],
+  "punto": [
+   42.88825,
+   13.8127
+  ],
+  "risultati": [
+   [
+    "Via Nino Bixio 8",
+    "118,2 km · Indirizzo",
+    "Via Nino Bixio 8, Monsampolo del Tronto (AP)"
+   ],
+   [
+    "Via Nino Bixio 8",
+    "116,9 km · Indirizzo",
+    "Via Nino Bixio 8, Firenze"
+   ]
+  ]
+ },
+ {
+  "i": 12,
+  "cercato": "Via De Nicola 1 Bologna",
+  "numero": "1",
+  "esatto": [
+   "Via Enrico de Nicola 1",
+   "178,8 km · Indirizzo",
+   "Via Enrico de Nicola 1, Bologna (BO)"
+  ],
+  "punto": [
+   44.50341,
+   11.27792
+  ],
+  "risultati": [
+   [
+    "Via Enrico de Nicola 1",
+    "178,8 km · Indirizzo",
+    "Via Enrico de Nicola 1, Bologna (BO)"
+   ],
+   [
+    "Via Nicola Gogol 1",
+    "179,1 km · Indirizzo",
+    "Via Nicola Gogol 1, Bologna (BO)"
+   ]
+  ]
+ },
+ {
+  "i": 13,
+  "cercato": "Via Ferrarese 153/a Bologna",
+  "numero": "153a",
+  "esatto": [
+   "Via Ferrarese 153/A",
+   "176,9 km · Indirizzo",
+   "Via Ferrarese 153/A, Bologna (BO)"
+  ],
+  "punto": [
+   44.51452,
+   11.353
+  ],
+  "risultati": [
+   [
+    "Via Ferrarese 153/A",
+    "176,9 km · Indirizzo",
+    "Via Ferrarese 153/A, Bologna (BO)"
+   ]
+  ]
+ },
+ {
+  "i": 14,
+  "cercato": "Viale PIETRAMELLARA 20/A Bologna",
+  "numero": "20a",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Viale Pietro Pietramellara 20",
+    "176,5 km · Indirizzo",
+    "Viale Pietro Pietramellara 20, Bologna (BO)",
+    "Approssimato: il civico 20/A non c'è. Questo è il più vicino sulla stessa via, il 20."
+   ]
+  ]
+ },
+ {
+  "i": 15,
+  "cercato": "Via Deledda 26 Bologna",
+  "numero": "26",
+  "esatto": [
+   "Via Grazia Deledda 26",
+   "174,9 km · Indirizzo",
+   "Via Grazia Deledda 26, Bologna (BO)"
+  ],
+  "punto": [
+   44.50993,
+   11.39598
+  ],
+  "risultati": [
+   [
+    "Via Grazia Deledda 26",
+    "174,9 km · Indirizzo",
+    "Via Grazia Deledda 26, Bologna (BO)"
+   ],
+   [
+    "Via Grazia Deledda 26",
+    "98,2 km · Indirizzo",
+    "Via Grazia Deledda 26"
+   ]
+  ]
+ },
+ {
+  "i": 16,
+  "cercato": "Via Stendhal 5/a Bologna",
+  "numero": "5a",
+  "esatto": [
+   "Via Stendhal 5/A",
+   "178,6 km · Indirizzo",
+   "Via Stendhal 5/A, Bologna (BO)"
+  ],
+  "punto": [
+   44.53231,
+   11.35428
+  ],
+  "risultati": [
+   [
+    "Via Stendhal 5/A",
+    "178,6 km · Indirizzo",
+    "Via Stendhal 5/A, Bologna (BO)"
+   ]
+  ]
+ },
+ {
+  "i": 17,
+  "cercato": "Via della Battaglia 25 Bologna",
+  "numero": "25",
+  "esatto": [
+   "Via della Battaglia 25",
+   "171,2 km · Indirizzo",
+   "Via della Battaglia 25, Bologna (BO)"
+  ],
+  "punto": [
+   44.4654,
+   11.37748
+  ],
+  "risultati": [
+   [
+    "Via della Battaglia 25",
+    "171,2 km · Indirizzo",
+    "Via della Battaglia 25, Bologna (BO)"
+   ],
+   [
+    "Via San Martino della Battaglia 25",
+    "134,3 km · Indirizzo",
+    "Via San Martino della Battaglia 25, Roma"
+   ]
+  ]
+ },
+ {
+  "i": 18,
+  "cercato": "Via M. Emilio Lepido 222/2 Bologna",
+  "numero": "2",
+  "esatto": [
+   "Via Marco Emilio Lepido 222/2",
+   "183,4 km · Indirizzo",
+   "Via Marco Emilio Lepido 222/2, Bologna (BO)"
+  ],
+  "punto": [
+   44.53244,
+   11.2319
+  ],
+  "risultati": [
+   [
+    "Via Marco Emilio Lepido 222/2",
+    "183,4 km · Indirizzo",
+    "Via Marco Emilio Lepido 222/2, Bologna (BO)"
+   ]
+  ]
+ },
+ {
+  "i": 19,
+  "cercato": "Via del Lavoro 19 Bologna",
+  "numero": "19",
+  "esatto": [
+   "Via del Lavoro 19",
+   "175,8 km · Indirizzo",
+   "Via del Lavoro 19, Bologna (BO)"
+  ],
+  "punto": [
+   44.50558,
+   11.35972
+  ],
+  "risultati": [
+   [
+    "Via del Lavoro 19",
+    "175,8 km · Indirizzo",
+    "Via del Lavoro 19, Bologna (BO)"
+   ],
+   [
+    "Via Maestri del Lavoro 19",
+    "173,4 km · Indirizzo",
+    "Via Maestri del Lavoro 19, Bologna (BO)"
+   ]
+  ]
+ },
+ {
+  "i": 20,
+  "cercato": "Piazza Duomo 35 Voghera",
+  "numero": "35",
+  "esatto": [
+   "Piazza Duomo 35",
+   "341,7 km · Indirizzo",
+   "Piazza Duomo 35, Voghera (PV)"
+  ],
+  "punto": [
+   44.99218,
+   9.00903
+  ],
+  "risultati": [
+   [
+    "Piazza Duomo 35",
+    "341,7 km · Indirizzo",
+    "Piazza Duomo 35, Voghera (PV)"
+   ],
+   [
+    "Piazza del Duomo 35",
+    "118,0 km · Indirizzo",
+    "Piazza del Duomo 35, L'Aquila, Abruzzo, 67100"
+   ]
+  ]
+ },
+ {
+  "i": 21,
+  "cercato": "Via emilia 251 Voghera",
+  "numero": "251",
+  "esatto": [
+   "Via Emilia 251",
+   "341,6 km · Indirizzo",
+   "Via Emilia 251, Voghera, Lombardy, 27058"
+  ],
+  "punto": [
+   44.995586,
+   9.014794
+  ],
+  "risultati": [
+   [
+    "Via Emilia Romagna 251",
+    "150,4 km · Indirizzo",
+    "Via Emilia Romagna 251, San Vincenzo"
+   ],
+   [
+    "Via Emilia 251",
+    "341,6 km · Indirizzo",
+    "Via Emilia 251, Voghera, Lombardy, 27058"
+   ]
+  ]
+ },
+ {
+  "i": 22,
+  "cercato": "Via Plana 55 Voghera",
+  "numero": "55",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Giovanni Plana 53",
+    "342,0 km · Indirizzo",
+    "Via Giovanni Plana 53, Voghera (PV)",
+    "Approssimato: il civico 55 non c'è. Questo è il più vicino sulla stessa via, il 53."
+   ]
+  ]
+ },
+ {
+  "i": 23,
+  "cercato": "Via Emilia 94 Voghera",
+  "numero": "94",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Emilia 94",
+    "152,9 km · Indirizzo",
+    "Via Emilia 94, Monsummano Terme"
+   ],
+   [
+    "Via Emilia Romagna 94",
+    "160,5 km · Indirizzo",
+    "Via Emilia Romagna 94, Uzzano"
+   ]
+  ]
+ },
+ {
+  "i": 24,
+  "cercato": "Piazza Duomo 16 Voghera",
+  "numero": "16",
+  "esatto": [
+   "Piazza Duomo 16",
+   "341,8 km · Indirizzo",
+   "Piazza Duomo 16, Voghera (PV)"
+  ],
+  "punto": [
+   44.99261,
+   9.00825
+  ],
+  "risultati": [
+   [
+    "Piazza Duomo 16",
+    "341,8 km · Indirizzo",
+    "Piazza Duomo 16, Voghera (PV)"
+   ],
+   [
+    "Piazza Del Duomo 16",
+    "117,5 km · Indirizzo",
+    "Piazza Del Duomo 16, Firenze"
+   ]
+  ]
+ },
+ {
+  "i": 25,
+  "cercato": "Via Giuseppe Garibaldi 61 Voghera",
+  "numero": "61",
+  "esatto": [
+   "Via Giuseppe Garibaldi 61",
+   "341,5 km · Indirizzo",
+   "Via Giuseppe Garibaldi 61, Voghera (PV)"
+  ],
+  "punto": [
+   44.99179,
+   9.01159
+  ],
+  "risultati": [
+   [
+    "Via Giuseppe Garibaldi 61",
+    "341,5 km · Indirizzo",
+    "Via Giuseppe Garibaldi 61, Voghera (PV)"
+   ],
+   [
+    "Via Giuseppe Garibaldi 61",
+    "37,9 km · Indirizzo",
+    "Via Giuseppe Garibaldi 61, Costacciaro, Umbria, 06021"
+   ]
+  ]
+ },
+ {
+  "i": 26,
+  "cercato": "Via del Lavoro 11 Voghera",
+  "numero": "11",
+  "esatto": [
+   "Viale del Lavoro 11",
+   "342,6 km · Indirizzo",
+   "Viale del Lavoro 11, Voghera (PV)"
+  ],
+  "punto": [
+   44.99328,
+   8.99671
+  ],
+  "risultati": [
+   [
+    "Viale del Lavoro 11",
+    "342,6 km · Indirizzo",
+    "Viale del Lavoro 11, Voghera (PV)"
+   ],
+   [
+    "Via del Lavoro 11",
+    "1,3 km · Indirizzo",
+    "Via del Lavoro 11, Perugia (PG)"
+   ]
+  ]
+ },
+ {
+  "i": 27,
+  "cercato": "Via Emilia 41 Voghera",
+  "numero": "41",
+  "esatto": [
+   "Via Emilia 41",
+   "341,9 km · Indirizzo",
+   "Via Emilia 41, Voghera (PV)"
+  ],
+  "punto": [
+   44.99289,
+   9.00743
+  ],
+  "risultati": [
+   [
+    "Via Emilia 41",
+    "341,9 km · Indirizzo",
+    "Via Emilia 41, Voghera (PV)"
+   ],
+   [
+    "Via Emilia 41",
+    "125,0 km · Indirizzo",
+    "Via Emilia 41, Firenze"
+   ]
+  ]
+ },
+ {
+  "i": 28,
+  "cercato": "Piazza Vittoria 40 Ottone",
+  "numero": "40",
+  "esatto": [
+   "Piazza della Vittoria 40",
+   "297,2 km · Indirizzo",
+   "Piazza della Vittoria 40, Ottone (PC)"
+  ],
+  "punto": [
+   44.62285,
+   9.33338
+  ],
+  "risultati": [
+   [
+    "Piazza della Vittoria 40",
+    "297,2 km · Indirizzo",
+    "Piazza della Vittoria 40, Ottone (PC)"
+   ],
+   [
+    "Piazza della Vittoria 40",
+    "174,5 km · Indirizzo",
+    "Piazza della Vittoria 40, Livorno, Tuscany, 57125"
+   ]
+  ]
+ },
+ {
+  "i": 29,
+  "cercato": "Via Madonna delle Grazie 1 Messina",
+  "numero": "1",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Madonna delle Grazie 1",
+    "21,6 km · Indirizzo",
+    "Via Madonna delle Grazie 1, Gaglietole, Collazzone (PG)"
+   ],
+   [
+    "Via Madonna delle Grazie 1",
+    "23,0 km · Indirizzo",
+    "Via Madonna delle Grazie 1, Marsciano (PG)"
+   ]
+  ]
+ },
+ {
+  "i": 30,
+  "cercato": "Stradale 114 Km 4 750 Via Giorgio La Pira 20 Messina",
+  "numero": "20",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Stradale Lucera 114",
+    "292,4 km · Indirizzo",
+    "Via Stradale Lucera 114, Alberona (FG)",
+    "Approssimato: il Comune ha indicato lo stesso punto per molti numeri di questa via."
+   ]
+  ]
+ },
+ {
+  "i": 31,
+  "cercato": "Via Nuova 21 Messina",
+  "numero": "21",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Nuova 21",
+    "38,0 km · Indirizzo",
+    "Via Nuova 21, Cannaiola, Trevi (PG)"
+   ],
+   [
+    "Via Nuova 21",
+    "47,6 km · Indirizzo",
+    "Via Nuova 21, Selci - Lama, San Giustino (PG)"
+   ]
+  ]
+ },
+ {
+  "i": 32,
+  "cercato": "Viale San Martino 166 Ang. Via N.bixio Messina",
+  "numero": null,
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Viale San Martino 102",
+    "100,4 km · Indirizzo",
+    "Viale San Martino 102, Riccione (RN)",
+    "Approssimato: il civico 166 non c'è. Questo è il più vicino sulla stessa via, il 102."
+   ]
+  ]
+ },
+ {
+  "i": 33,
+  "cercato": "Via MICHELANGELO RIZZO 33 Messina",
+  "numero": "33",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Dello",
+    "314,8 km · Indirizzo",
+    "Dello (BS)",
+    "Approssimato: Via Arturo Benedetti Michelangeli esiste ma non ha posizioni. Questo è il centro del Comune."
+   ]
+  ]
+ },
+ {
+  "i": 34,
+  "cercato": "Via Nazionale 237 Messina",
+  "numero": "237",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Nazionale 237",
+    "84,3 km · Indirizzo",
+    "Via Nazionale 237, Colbordolo, Vallefoglia (PU)"
+   ],
+   [
+    "Via Nazionale 237",
+    "112,9 km · Indirizzo",
+    "Via Nazionale 237, Fermo (FM)"
+   ]
+  ]
+ },
+ {
+  "i": 35,
+  "cercato": "Viale Boccetta is.381 20 Messina",
+  "numero": "20",
+  "esatto": null,
+  "punto": null,
+  "risultati": []
+ },
+ {
+  "i": 36,
+  "cercato": "Via SANTA CECILIA angolo Via CEsare Battisti 125 Messina",
+  "numero": "125",
+  "esatto": null,
+  "punto": null,
+  "risultati": []
+ },
+ {
+  "i": 37,
+  "cercato": "Via Mazzini 56 Casarano",
+  "numero": "56",
+  "esatto": [
+   "Via Giuseppe Mazzini 56",
+   "591,2 km · Indirizzo",
+   "Via Giuseppe Mazzini 56, Casarano (LE)"
+  ],
+  "punto": [
+   40.01176,
+   18.16799
+  ],
+  "risultati": [
+   [
+    "Via Giuseppe Mazzini 56",
+    "591,2 km · Indirizzo",
+    "Via Giuseppe Mazzini 56, Casarano (LE)"
+   ],
+   [
+    "Viale Giuseppe Mazzini 56",
+    "116,6 km · Indirizzo",
+    "Viale Giuseppe Mazzini 56, Firenze"
+   ]
+  ]
+ },
+ {
+  "i": 38,
+  "cercato": "Viale Francesco Ferrari 100 Casarano",
+  "numero": "100",
+  "esatto": [
+   "Viale Francesco Ferrari 100",
+   "590,4 km · Indirizzo",
+   "Viale Francesco Ferrari 100, Casarano (LE)"
+  ],
+  "punto": [
+   40.01677,
+   18.1615
+  ],
+  "risultati": [
+   [
+    "Viale Francesco Ferrari 100",
+    "590,4 km · Indirizzo",
+    "Viale Francesco Ferrari 100, Casarano (LE)"
+   ]
+  ]
+ },
+ {
+  "i": 39,
+  "cercato": "Via Carlo Magno 36 Casarano",
+  "numero": "36",
+  "esatto": [
+   "Via Carlo Magno 36",
+   "590,5 km · Indirizzo",
+   "Via Carlo Magno 36, Casarano, Puglia, 73042"
+  ],
+  "punto": [
+   40.014303,
+   18.159804
+  ],
+  "risultati": [
+   [
+    "Via Carlo Magno 36",
+    "590,5 km · Indirizzo",
+    "Via Carlo Magno 36, Casarano, Puglia, 73042"
+   ]
+  ]
+ },
+ {
+  "i": 40,
+  "cercato": "Via Solferino Ang. Via Poerio 138 Casarano",
+  "numero": "138",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "L'angolo delle Rose",
+    "141 m · Party and event planning",
+    "Via Alessi, 1, 06122 Perugia"
+   ],
+   [
+    "Doppelganger",
+    "197 m · Fashion",
+    "CORSO PIETRO VANNUCCI 22, 06121 PERUGIA",
+    "Chiama"
+   ]
+  ]
+ },
+ {
+  "i": 41,
+  "cercato": "Via CAVOUR 5 Casarano",
+  "numero": "5",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Cavour 5",
+    "22,7 km · Indirizzo",
+    "Via Cavour 5, Marsciano (PG)"
+   ],
+   [
+    "Via Camillo Benso Conte di Cavour, 5",
+    "95,7 km · Indirizzo",
+    "Via Camillo Benso Conte di Cavour, 5"
+   ]
+  ]
+ },
+ {
+  "i": 42,
+  "cercato": "Via CALATAFIMI 40 Casarano",
+  "numero": "40",
+  "esatto": [
+   "Via Calatafimi 40",
+   "590,7 km · Indirizzo",
+   "Via Calatafimi 40, Casarano (LE)"
+  ],
+  "punto": [
+   40.00917,
+   18.1587
+  ],
+  "risultati": [
+   [
+    "Via Calatafimi 40",
+    "590,7 km · Indirizzo",
+    "Via Calatafimi 40, Casarano (LE)"
+   ],
+   [
+    "Viale Calatafimi 40",
+    "116,3 km · Indirizzo",
+    "Viale Calatafimi 40, Firenze"
+   ]
+  ]
+ },
+ {
+  "i": 43,
+  "cercato": "Piazza della Repubblica 24 Piano di Sorrento",
+  "numero": "24",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Piazza della Repubblica 24",
+    "30,6 km · Indirizzo",
+    "Piazza della Repubblica 24, Foligno (PG)"
+   ],
+   [
+    "Piazza della Repubblica 24",
+    "47,6 km · Indirizzo",
+    "Piazza della Repubblica 24, Selci - Lama, San Giustino (PG)"
+   ]
+  ]
+ },
+ {
+  "i": 44,
+  "cercato": "Corso Italia 261 Piano di Sorrento",
+  "numero": "261",
+  "esatto": [
+   "Corso Italia 261",
+   "322,4 km · Indirizzo",
+   "Corso Italia 261, Piano di Sorrento, Campania, 80063"
+  ],
+  "punto": [
+   40.632927,
+   14.412622
+  ],
+  "risultati": [
+   [
+    "Corso Italia 261",
+    "500,1 km · Indirizzo",
+    "Corso Italia 261, Taranto (TA)"
+   ],
+   [
+    "Corso Italia 261",
+    "322,4 km · Indirizzo",
+    "Corso Italia 261, Piano di Sorrento, Campania, 80063"
+   ]
+  ]
+ },
+ {
+  "i": 45,
+  "cercato": "Corso Italia 88 Piano di Sorrento",
+  "numero": "88",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Corso Italia 88",
+    "55,0 km · Indirizzo",
+    "Corso Italia 88, Castelraimondo (MC)"
+   ],
+   [
+    "Corso Italia 88",
+    "80,3 km · Indirizzo",
+    "Corso Italia 88, Viterbo (VT)"
+   ]
+  ]
+ }
+]

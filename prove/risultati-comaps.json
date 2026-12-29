@@ -1,0 +1,1457 @@
+[
+ {
+  "i": 0,
+  "cercato": "Piazza Matteotti 26 Perugia",
+  "numero": "26",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Piazza Matteotti",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Piazza Matteotti",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Piazza Matteotti",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Piazza Giacomo Matteotti",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Piazza Giacomo Matteotti",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Piazza Giacomo Matteotti",
+    "Bastia Umbra, Umbria, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 1,
+  "cercato": "via benedetto croce 65 Perugia",
+  "numero": "65",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Benedetto Croce",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Via Benedetto Croce",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "San Benedetto del Tronto",
+    "Marche, Italy"
+   ],
+   [
+    "Via Benedetto Croce",
+    "Trestina, Umbria, Italy"
+   ],
+   [
+    "Via Oreste di Benedetto",
+    "Cava de' Tirreni, Campania, Italy"
+   ],
+   [
+    "Via San Benedetto",
+    "Salerno, Campania, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 2,
+  "cercato": "Via Dell' Ala 15/D Perugia",
+  "numero": "15d",
+  "esatto": [
+   "Farmacia Bolli 1833",
+   "Perugia, Via dell'Ala, 15d, Umbria, Italy"
+  ],
+  "punto": [
+   43.131224,
+   12.44764
+  ],
+  "risultati": [
+   [
+    "Farmacia Bolli 1833",
+    "Perugia, Via dell'Ala, 15d, Umbria, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 3,
+  "cercato": "Via Bellini 36 Perugia",
+  "numero": "36",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Vincenzo Bellini",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Via Vincenzo Bellini",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Via Vincenzo Bellini",
+    "Gubbio, Umbria, Italy"
+   ],
+   [
+    "Via Bellini",
+    "Mercatino Conca, Marche, Italy"
+   ],
+   [
+    "Via Giuseppe Bellini",
+    "Gubbio, Umbria, Italy"
+   ],
+   [
+    "Via Vincenzo Bellini",
+    "Fermignano, Marche, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 4,
+  "cercato": "Via della Cooperativa 5 Perugia",
+  "numero": "5",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via della Pergola",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Via della Pescara",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Via della Pallotta",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Via della Stella",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Via Della Rupe",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Via della Cupa",
+    "Perugia, Umbria, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 5,
+  "cercato": "Via Della Pallotta 5/O Perugia",
+  "numero": "5o",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Farmacia Comunale Afas 1",
+    "Perugia, Via della Pallotta, 5, Umbria, Italy"
+   ],
+   [
+    "Via Palermo",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Via della Pace",
+    "Gliaca di Piraino, Sicily, Italy"
+   ],
+   [
+    "Via della Pallotta",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Via della Pallotta",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Via della Paletta",
+    "Perugia, Umbria, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 6,
+  "cercato": "Strada Ponte Felcino - Ponte Pattoli 11/L Perugia",
+  "numero": "11l",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Strada Ponte Felcino - Ponte Pattoli",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Strada Ponte Felcino - Ponte Pattoli",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Strada Ponte Felcino - Ponte Pattoli",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Strada Ponte Pattoli - Ramazzano Passo dell'Acqua",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Strada Ponte Pattoli-Ponte Resina",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Strada Perugia - San Marco",
+    "Perugia, Umbria, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 7,
+  "cercato": "Strada Trasimeno Ovest 159z18 Perugia",
+  "numero": "18",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Arte Hotel",
+    "Perugia, Strada Trasimeno Ovest, 159z, Umbria, Italy"
+   ],
+   [
+    "Farmacia Comunale Afas 13",
+    "Perugia, Strada Trasimeno Ovest, 159, Umbria, Italy"
+   ],
+   [
+    "Strada Trasimeno Ovest",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Strada Trasimeno Ovest",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Raccordo Autostradale Perugia-Bettolle",
+    "Passignano sul Trasimeno, Umbria, Italy"
+   ],
+   [
+    "Raccordo Autostradale Bettolle-Perugia",
+    "Passignano sul Trasimeno, Umbria, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 8,
+  "cercato": "Via Italo Balbo 72/b Itri",
+  "numero": "72b",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Farmacia Appia",
+    "Itri, Via Italo Balbo, 72, Lazio, Italy"
+   ],
+   [
+    "Azienda Farmaceutica Itri SPA",
+    "Itri, Lazio, Italy"
+   ],
+   [
+    "Via Italo Balbo",
+    "Minturno, Lazio, Italy"
+   ],
+   [
+    "Itri",
+    "Lazio, Italy"
+   ],
+   [
+    "Via Italo Balbo",
+    "Castel Volturno, Campania, Italy"
+   ],
+   [
+    "Traversa seconda Via Italo Balbo",
+    "Castel Volturno, Campania, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 9,
+  "cercato": "Piazza Incoronazione 21 Itri",
+  "numero": "21",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Piazza Incoronazione",
+    "Itri, Lazio, Italy"
+   ],
+   [
+    "Piazza Incoronazione",
+    "Itri, Lazio, Italy"
+   ],
+   [
+    "Itri",
+    "Lazio, Italy"
+   ],
+   [
+    "Piazza dell'Incoronazione",
+    "Torremaggiore, Apulia, Italy"
+   ],
+   [
+    "Piazza Dell'Incoronazione",
+    "San Severo, Apulia, Italy"
+   ],
+   [
+    "Piazza Palatina",
+    "Lazio, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 10,
+  "cercato": "Via Reginaldo Binni 6 Monsampolo del Tronto",
+  "numero": "6",
+  "esatto": [
+   "Farmacia Fofò",
+   "Monsampolo del Tronto, Via Riginaldo Binni, 6, Marche, Italy"
+  ],
+  "punto": [
+   42.898104,
+   13.791228
+  ],
+  "risultati": [
+   [
+    "Farmacia Fofò",
+    "Monsampolo del Tronto, Via Riginaldo Binni, 6, Marche, Italy"
+   ],
+   [
+    "Poste Italiane Monsampolo del Tronto",
+    "Monsampolo del Tronto, Marche, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 11,
+  "cercato": "Via NINO BIXIO 8 Monsampolo del Tronto",
+  "numero": "8",
+  "esatto": [
+   "Farmacia Rocchegiani",
+   "Stella, Via Nino Bixio, 8, Marche, Italy"
+  ],
+  "punto": [
+   42.888251,
+   13.812683
+  ],
+  "risultati": [
+   [
+    "Farmacia Rocchegiani",
+    "Stella, Via Nino Bixio, 8, Marche, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 12,
+  "cercato": "Via De Nicola 1 Bologna",
+  "numero": "1",
+  "esatto": [
+   "Conad City",
+   "Bologna, Via Enrico De Nicola, 1, Emilia-Romagna, Italy"
+  ],
+  "punto": [
+   44.503176,
+   11.278047
+  ],
+  "risultati": [
+   [
+    "Conad City",
+    "Bologna, Via Enrico De Nicola, 1, Emilia-Romagna, Italy"
+   ],
+   [
+    "Benu Farmacia De Nicola",
+    "Bologna, Via Enrico De Nicola, 1, Emilia-Romagna, Italy"
+   ],
+   [
+    "Pizzeria Al Castello",
+    "Bologna, Via Enrico De Nicola, 1, Emilia-Romagna, Italy"
+   ],
+   [
+    "Bar Annalisa",
+    "Bologna, Via Enrico De Nicola, 1, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Enrico De Nicola, 1",
+    "Bologna, Via Enrico De Nicola, 1, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Enrico De Nicola, 1",
+    "Imola, Via Enrico De Nicola, 1, Emilia-Romagna, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 13,
+  "cercato": "Via Ferrarese 153/a Bologna",
+  "numero": "153a",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Ferrarese, 153",
+    "Bologna, Via Ferrarese, 153, Emilia-Romagna, Italy"
+   ],
+   [
+    "Benu Farmacia Ferrarese",
+    "Bologna, Via Ferrarese, 153, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Ferrarese",
+    "Bologna, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Ferrarese",
+    "Bologna, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Ferrarese",
+    "Castel Maggiore, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Ferrarese",
+    "Bologna, Emilia-Romagna, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 14,
+  "cercato": "Viale PIETRAMELLARA 20/A Bologna",
+  "numero": "20a",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "UNA Hotel Bologna",
+    "Bologna, Viale Pietro Pietramellara, 41, Emilia-Romagna, Italy"
+   ],
+   [
+    "Dispensa Emilia",
+    "Bologna, Viale Pietro Pietramellara, 20, Emilia-Romagna, Italy"
+   ],
+   [
+    "Viale Pietro Pietramellara, 20",
+    "Bologna, Viale Pietro Pietramellara, 20, Emilia-Romagna, Italy"
+   ],
+   [
+    "Piazza venti Settembre",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Piazza venti Settembre",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Castel Guelfo di Bologna",
+    "Emilia-Romagna, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 15,
+  "cercato": "Via Deledda 26 Bologna",
+  "numero": "26",
+  "esatto": [
+   "Farmacia Lloyds del Pilastro",
+   "Bologna, Via Grazia Deledda, 26, Emilia-Romagna, Italy"
+  ],
+  "punto": [
+   44.509905,
+   11.396029
+  ],
+  "risultati": [
+   [
+    "Farmacia Lloyds del Pilastro",
+    "Bologna, Via Grazia Deledda, 26, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Grazia Deledda, 26a",
+    "Bologna, Via Grazia Deledda, 26a, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Deledda",
+    "Granarolo dell'Emilia, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Deledda",
+    "Crespellano, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Grazia Deledda",
+    "San Giorgio di Piano, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Grazia Deledda",
+    "Bologna, Emilia-Romagna, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 16,
+  "cercato": "Via Stendhal 5/a Bologna",
+  "numero": "5a",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Stendhal, 5",
+    "Bologna, Via Stendhal, 5, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Stendhal",
+    "Bologna, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Henri Beyle Stendhal",
+    "Bologna, Emilia-Romagna, Italy"
+   ],
+   [
+    "Stendhal",
+    "Bologna, Emilia-Romagna, Italy"
+   ],
+   [
+    "Castel Guelfo di Bologna",
+    "Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Bologna",
+    "Pontenure, Emilia-Romagna, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 17,
+  "cercato": "Via della Battaglia 25 Bologna",
+  "numero": "25",
+  "esatto": [
+   "Via della Battaglia, 25",
+   "Bologna, Via della Battaglia, 25, Emilia-Romagna, Italy"
+  ],
+  "punto": [
+   44.46537,
+   11.377527
+  ],
+  "risultati": [
+   [
+    "Via della Battaglia, 25",
+    "Bologna, Via della Battaglia, 25, Emilia-Romagna, Italy"
+   ],
+   [
+    "Car Repair Workshop",
+    "Bologna, Via della Battaglia, 25, Emilia-Romagna, Italy"
+   ],
+   [
+    "Lloyds Battaglia",
+    "Bologna, Via della Battaglia, 25e, Emilia-Romagna, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 18,
+  "cercato": "Via M. Emilio Lepido 222/2 Bologna",
+  "numero": "2",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Marco Emilio Lepido",
+    "Bologna, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Marco Emilio Lepido",
+    "Bologna, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Marco Emilio Lepido",
+    "Bologna, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Marco Emilio Lepido",
+    "Bologna, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Marco Emilio Lepido",
+    "Bologna, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Emilio Baumann",
+    "Bologna, Emilia-Romagna, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 19,
+  "cercato": "Via del Lavoro 19 Bologna",
+  "numero": "19",
+  "esatto": [
+   "Pizzikotto - Pizzeria & Lifferia",
+   "Bologna, Via del Lavoro, 19, Emilia-Romagna, Italy"
+  ],
+  "punto": [
+   44.50559,
+   11.359232
+  ],
+  "risultati": [
+   [
+    "Via del Lavoro, 19",
+    "Casalecchio di Reno, Via del Lavoro, 19, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Maestri del Lavoro, 19",
+    "Bologna, Via Maestri del Lavoro, 19, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Maestri del Lavoro, 19",
+    "Medicina, Via Maestri del Lavoro, 19, Emilia-Romagna, Italy"
+   ],
+   [
+    "Pizzikotto - Pizzeria & Lifferia",
+    "Bologna, Via del Lavoro, 19, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via del Lavoro, 19",
+    "Bologna, Via del Lavoro, 19, Emilia-Romagna, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 20,
+  "cercato": "Piazza Duomo 35 Voghera",
+  "numero": "35",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Piazza Duomo",
+    "Voghera, Lombardy, Italy"
+   ],
+   [
+    "Piazza Duomo",
+    "Voghera, Lombardy, Italy"
+   ],
+   [
+    "Voghera",
+    "Lombardy, Italy"
+   ],
+   [
+    "Piazza Duomo",
+    "Pavia, Lombardy, Italy"
+   ],
+   [
+    "Galleria Duomo",
+    "Voghera, Lombardy, Italy"
+   ],
+   [
+    "Piazza Duomo",
+    "Pavia, Lombardy, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 21,
+  "cercato": "Via emilia 251 Voghera",
+  "numero": "251",
+  "esatto": [
+   "Via Emilia, 251",
+   "Voghera, Via Emilia, 251, Lombardy, Italy"
+  ],
+  "punto": [
+   44.995586,
+   9.014793
+  ],
+  "risultati": [
+   [
+    "Via Emilia, 251",
+    "Voghera, Via Emilia, 251, Lombardy, Italy"
+   ],
+   [
+    "Via Emilia",
+    "Cascina San Bovo, Lombardy, Italy"
+   ],
+   [
+    "Via Emilia",
+    "Cascina Bonani, Lombardy, Italy"
+   ],
+   [
+    "Via Emilia",
+    "San Lazzaro di Savena, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Emilia Levante",
+    "Bologna, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Emilia",
+    "San Lazzaro di Savena, Emilia-Romagna, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 22,
+  "cercato": "Via Plana 55 Voghera",
+  "numero": "55",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Giovanni Plana",
+    "Voghera, Lombardy, Italy"
+   ],
+   [
+    "Via Giovanni Plana",
+    "Voghera, Lombardy, Italy"
+   ],
+   [
+    "Voghera",
+    "Lombardy, Italy"
+   ],
+   [
+    "Piazzetta Giovanni Plana",
+    "Voghera, Lombardy, Italy"
+   ],
+   [
+    "Piazzetta Giovanni Plana",
+    "Voghera, Lombardy, Italy"
+   ],
+   [
+    "Via Giovanni Plana",
+    "Monticelli Pavese, Lombardy, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 23,
+  "cercato": "Via Emilia 94 Voghera",
+  "numero": "94",
+  "esatto": [
+   "Defibrillator",
+   "Voghera, Via Emilia, 94, Lombardy, Italy"
+  ],
+  "punto": [
+   44.993613,
+   9.008308
+  ],
+  "risultati": [
+   [
+    "Defibrillator",
+    "Voghera, Via Emilia, 94, Lombardy, Italy"
+   ],
+   [
+    "Via Emilia, 94",
+    "Voghera, Via Emilia, 94, Lombardy, Italy"
+   ],
+   [
+    "Ubik Voghera",
+    "Voghera, Via Emilia, 102, Lombardy, Italy"
+   ],
+   [
+    "Via Emilia",
+    "Cascina San Bovo, Lombardy, Italy"
+   ],
+   [
+    "Via Emilia",
+    "Cascina Bonani, Lombardy, Italy"
+   ],
+   [
+    "Voghera",
+    "Lombardy, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 24,
+  "cercato": "Piazza Duomo 16 Voghera",
+  "numero": "16",
+  "esatto": [
+   "Piazza Duomo, 16",
+   "Voghera, Piazza Duomo, 16, Lombardy, Italy"
+  ],
+  "punto": [
+   44.992343,
+   9.00831
+  ],
+  "risultati": [
+   [
+    "Piazza Duomo, 16",
+    "Voghera, Piazza Duomo, 16, Lombardy, Italy"
+   ],
+   [
+    "Voghera",
+    "Lombardy, Italy"
+   ],
+   [
+    "Piazza Duomo",
+    "Voghera, Lombardy, Italy"
+   ],
+   [
+    "Piazza Duomo",
+    "Voghera, Lombardy, Italy"
+   ],
+   [
+    "Piazza Duomo",
+    "Pavia, Lombardy, Italy"
+   ],
+   [
+    "Piazza Duomo",
+    "Pavia, Lombardy, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 25,
+  "cercato": "Via Giuseppe Garibaldi 61 Voghera",
+  "numero": "61",
+  "esatto": [
+   "Via Giuseppe Garibaldi, 61",
+   "Voghera, Via Giuseppe Garibaldi, 61, Lombardy, Italy"
+  ],
+  "punto": [
+   44.991766,
+   9.011604
+  ],
+  "risultati": [
+   [
+    "Via Giuseppe Garibaldi, 61",
+    "Voghera, Via Giuseppe Garibaldi, 61, Lombardy, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 26,
+  "cercato": "Via del Lavoro 11 Voghera",
+  "numero": "11",
+  "esatto": [
+   "Viale del Lavoro, 11",
+   "Voghera, Viale del Lavoro, 11, Lombardy, Italy"
+  ],
+  "punto": [
+   44.99345,
+   8.996916
+  ],
+  "risultati": [
+   [
+    "Viale del Lavoro, 11",
+    "Voghera, Viale del Lavoro, 11, Lombardy, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 27,
+  "cercato": "Via Emilia 41 Voghera",
+  "numero": "41",
+  "esatto": [
+   "Via Emilia, 41",
+   "Voghera, Via Emilia, 41, Lombardy, Italy"
+  ],
+  "punto": [
+   44.992849,
+   9.007423
+  ],
+  "risultati": [
+   [
+    "Via Emilia, 41",
+    "Voghera, Via Emilia, 41, Lombardy, Italy"
+   ],
+   [
+    "Via Emilia",
+    "Cascina San Bovo, Lombardy, Italy"
+   ],
+   [
+    "Via Emilia",
+    "Cascina Bonani, Lombardy, Italy"
+   ],
+   [
+    "Voghera",
+    "Lombardy, Italy"
+   ],
+   [
+    "Via Emilia",
+    "Voghera, Lombardy, Italy"
+   ],
+   [
+    "Via Emilia",
+    "Casteggio, Lombardy, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 28,
+  "cercato": "Piazza Vittoria 40 Ottone",
+  "numero": "40",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Piazza Vittoria",
+    "Ottone, Emilia-Romagna, Italy"
+   ],
+   [
+    "Piazza della Vittoria",
+    "Vernasca, Emilia-Romagna, Italy"
+   ],
+   [
+    "Piazza della Vittoria",
+    "Pancarana, Lombardy, Italy"
+   ],
+   [
+    "Piazza della Vittoria",
+    "Pancarana, Lombardy, Italy"
+   ],
+   [
+    "Piazza della Vittoria",
+    "Zinasco, Lombardy, Italy"
+   ],
+   [
+    "Piazza della Vittoria",
+    "Zinasco, Lombardy, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 29,
+  "cercato": "Via Madonna delle Grazie 1 Messina",
+  "numero": "1",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Madonna delle Grazie",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Largo primo Maggio",
+    "Garlasco, Lombardy, Italy"
+   ],
+   [
+    "Via Primo Maggio",
+    "Gambolò, Lombardy, Italy"
+   ],
+   [
+    "Via Grazia Deledda",
+    "Garlasco, Lombardy, Italy"
+   ],
+   [
+    "Via Primo Maggio",
+    "San Martino Siccomario, Lombardy, Italy"
+   ],
+   [
+    "Via Primo Levi",
+    "Cava Manara, Lombardy, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 30,
+  "cercato": "Stradale 114 Km 4 750 Via Giorgio La Pira 20 Messina",
+  "numero": "20",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Messina",
+    "Sicily, Italy"
+   ],
+   [
+    "Via Giorgio La Pira",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Giorgio La Pira",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Giorgio La Pira",
+    "Presa, Sicily, Italy"
+   ],
+   [
+    "Via Giorgio Crisafi",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Giorgio La Pira",
+    "Barcellona Pozzo di Gotto, Sicily, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 31,
+  "cercato": "Via Nuova 21 Messina",
+  "numero": "21",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Trovato",
+    "Messina, Viale Cariddi, 21, Sicily, Italy"
+   ],
+   [
+    "Messina",
+    "Sicily, Italy"
+   ],
+   [
+    "Via Santa Maria la Nuova",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Piazza Santa Maria La Nuova",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Nuova",
+    "Linguaglossa, Sicily, Italy"
+   ],
+   [
+    "Via Nuova del Convento",
+    "Piedimonte Etneo, Sicily, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 32,
+  "cercato": "Viale San Martino 166 Ang. Via N.bixio Messina",
+  "numero": null,
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Messina",
+    "Sicily, Italy"
+   ],
+   [
+    "viale San Martino",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Viale San Martino",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Viale San Martino",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Messina",
+    "Capo d'Orlando, Sicily, Italy"
+   ],
+   [
+    "Via Messina",
+    "Fondachello, Sicily, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 33,
+  "cercato": "Via MICHELANGELO RIZZO 33 Messina",
+  "numero": "33",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Michelangelo Rizzo",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Messina",
+    "Sicily, Italy"
+   ],
+   [
+    "Via Michelangelo Merisi",
+    "Sapri, Campania, Italy"
+   ],
+   [
+    "Via Michelangelo Buonarroti",
+    "Sapri, Campania, Italy"
+   ],
+   [
+    "Via Michelangelo",
+    "Agropoli, Campania, Italy"
+   ],
+   [
+    "Via Michelangelo Buonarroti",
+    "Torre/Licinella, Campania, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 34,
+  "cercato": "Via Nazionale 237 Messina",
+  "numero": "237",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Messina",
+    "Sicily, Italy"
+   ],
+   [
+    "Via Nazionale",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Nazionale Locanda",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Nazionale Gesso",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Nazionale",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Nazionale",
+    "Rometta Marea, Sicily, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 35,
+  "cercato": "Viale Boccetta is.381 20 Messina",
+  "numero": "20",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Messina",
+    "Sicily, Italy"
+   ],
+   [
+    "Viale Boccetta",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Viadotto Boccetta",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Piazza venti Settembre",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Piazza venti Settembre",
+    "Perugia, Umbria, Italy"
+   ],
+   [
+    "Via Torrente Boccetta",
+    "Lipari, Sicily, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 36,
+  "cercato": "Via SANTA CECILIA angolo Via CEsare Battisti 125 Messina",
+  "numero": "125",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Messina",
+    "Sicily, Italy"
+   ],
+   [
+    "Via Cesare Battisti",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Cesare Battisti",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Santa Cecilia",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Cesare Battisti",
+    "Messina, Sicily, Italy"
+   ],
+   [
+    "Via Cesare Battisti",
+    "Riposto, Sicily, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 37,
+  "cercato": "Via Mazzini 56 Casarano",
+  "numero": "56",
+  "esatto": [
+   "Via Giuseppe Mazzini, 56",
+   "Casarano, Via Giuseppe Mazzini, 56, Apulia, Italy"
+  ],
+  "punto": null,
+  "risultati": [
+   [
+    "Via Giuseppe Mazzini, 56",
+    "Casarano, Via Giuseppe Mazzini, 56, Apulia, Italy"
+   ],
+   [
+    "Via Giuseppe Mazzini, 56",
+    "Giuggianello, Via Giuseppe Mazzini, 56, Apulia, Italy"
+   ],
+   [
+    "Via Mazzini",
+    "Matino, Apulia, Italy"
+   ],
+   [
+    "Via Mazzini",
+    "Racale, Apulia, Italy"
+   ],
+   [
+    "Via Giuseppe Mazzini",
+    "Casarano, Apulia, Italy"
+   ],
+   [
+    "Via Mazzini",
+    "Galatone, Apulia, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 38,
+  "cercato": "Viale Francesco Ferrari 100 Casarano",
+  "numero": "100",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Viale Francesco Ferrari",
+    "Casarano, Apulia, Italy"
+   ],
+   [
+    "Viale Francesco Ferrari",
+    "Casarano, Apulia, Italy"
+   ],
+   [
+    "Piazza San Francesco",
+    "Bobbio, Emilia-Romagna, Italy"
+   ],
+   [
+    "Piazza San Francesco",
+    "Bobbio, Emilia-Romagna, Italy"
+   ],
+   [
+    "Piazza San Francesco",
+    "Bobbio, Emilia-Romagna, Italy"
+   ],
+   [
+    "Via Enzo Ferrari",
+    "Casarano, Apulia, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 39,
+  "cercato": "Via Carlo Magno 36 Casarano",
+  "numero": "36",
+  "esatto": [
+   "Via Carlo Magno, 36",
+   "Casarano, Via Carlo Magno, 36, Apulia, Italy"
+  ],
+  "punto": [
+   40.014303,
+   18.159804
+  ],
+  "risultati": [
+   [
+    "Via Carlo Magno, 36",
+    "Casarano, Via Carlo Magno, 36, Apulia, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 40,
+  "cercato": "Via Solferino Ang. Via Poerio 138 Casarano",
+  "numero": "138",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Solferino",
+    "Casarano, Apulia, Italy"
+   ],
+   [
+    "Via Solferino",
+    "Casarano, Apulia, Italy"
+   ],
+   [
+    "Via Carlo Poerio",
+    "Casarano, Apulia, Italy"
+   ],
+   [
+    "Via Solferino",
+    "Alezio, Apulia, Italy"
+   ],
+   [
+    "Via Solferino",
+    "Presicce, Apulia, Italy"
+   ],
+   [
+    "Via Solferino",
+    "Corigliano d'Otranto, Apulia, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 41,
+  "cercato": "Via CAVOUR 5 Casarano",
+  "numero": "5",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Camillo Benso Conte di Cavour, 5",
+    "Giuggianello, Via Camillo Benso Conte di Cavour, 5, Apulia, Italy"
+   ],
+   [
+    "Via Cavour",
+    "Matino, Apulia, Italy"
+   ],
+   [
+    "Via Camillo Benso Conte di Cavour",
+    "Casarano, Apulia, Italy"
+   ],
+   [
+    "Via Camillo Benso, Conte di Cavour",
+    "Collepasso, Apulia, Italy"
+   ],
+   [
+    "Corte prima Cavour",
+    "Casarano, Apulia, Italy"
+   ],
+   [
+    "Via Cavour",
+    "Taurisano, Apulia, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 42,
+  "cercato": "Via CALATAFIMI 40 Casarano",
+  "numero": "40",
+  "esatto": null,
+  "punto": null,
+  "risultati": [
+   [
+    "Via Calatafimi",
+    "Casarano, Apulia, Italy"
+   ],
+   [
+    "Via Calatafimi",
+    "Matino, Apulia, Italy"
+   ],
+   [
+    "Via Calatafimi",
+    "Taurisano, Apulia, Italy"
+   ],
+   [
+    "Via Calatafimi",
+    "Ruffano, Apulia, Italy"
+   ],
+   [
+    "Via Calatafimi",
+    "Tuglie, Apulia, Italy"
+   ],
+   [
+    "Via Calatafimi",
+    "Ugento, Apulia, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 43,
+  "cercato": "Piazza della Repubblica 24 Piano di Sorrento",
+  "numero": "24",
+  "esatto": [
+   "Piazza della Repubblica, 24",
+   "Piano di Sorrento, Piazza della Repubblica, 24, Campania, Italy"
+  ],
+  "punto": [
+   40.632258,
+   14.407501
+  ],
+  "risultati": [
+   [
+    "Piazza della Repubblica, 24",
+    "Piano di Sorrento, Piazza della Repubblica, 24, Campania, Italy"
+   ],
+   [
+    "Piazza della Repubblica",
+    "Piano di Sorrento, Campania, Italy"
+   ],
+   [
+    "Piazza della Repubblica",
+    "Piano di Sorrento, Campania, Italy"
+   ],
+   [
+    "Piazza della Repubblica",
+    "Naples, Campania, Italy"
+   ],
+   [
+    "Piazza della Repubblica",
+    "Pozzuoli, Campania, Italy"
+   ],
+   [
+    "Piazza della Repubblica",
+    "Pozzuoli, Campania, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 44,
+  "cercato": "Corso Italia 261 Piano di Sorrento",
+  "numero": "261",
+  "esatto": [
+   "Corso Italia, 261",
+   "Piano di Sorrento, Corso Italia, 261, Campania, Italy"
+  ],
+  "punto": [
+   40.632927,
+   14.412621
+  ],
+  "risultati": [
+   [
+    "Corso Italia, 261",
+    "Piano di Sorrento, Corso Italia, 261, Campania, Italy"
+   ]
+  ]
+ },
+ {
+  "i": 45,
+  "cercato": "Corso Italia 88 Piano di Sorrento",
+  "numero": "88",
+  "esatto": [
+   "Farmacia Castellano Dr. Elio",
+   "Piano di Sorrento, Corso Italia, 88, Campania, Italy"
+  ],
+  "punto": [
+   40.632235,
+   14.410733
+  ],
+  "risultati": [
+   [
+    "Farmacia Castellano Dr. Elio",
+    "Piano di Sorrento, Corso Italia, 88, Campania, Italy"
+   ],
+   [
+    "Corso Italia, 88",
+    "Piano di Sorrento, Corso Italia, 88, Campania, Italy"
+   ]
+  ]
+ }
+]

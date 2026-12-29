@@ -1,0 +1,12 @@
+[
+  {"nome": "Vela Maps (progetto di partenza)", "versione": "81929a85", "github": "PimpinPumpkin/Vela", "licenza": "GPL-3.0"},
+  {"nome": "sherpa-onnx (AAR, con ONNX Runtime ed eSpeak NG)", "versione": "1.13.3", "github": "k2-fsa/sherpa-onnx", "licenza": "Apache-2.0; ONNX Runtime MIT; eSpeak NG GPL-3.0"},
+  {"nome": "OsmAnd osmand-java e osmand-shared-jvm (JAR)", "versione": "release obf-runtime di Vela, versione non dichiarata", "github": "osmandapp/OsmAnd", "licenza": "GPL-3.0"},
+  {"nome": "GNU Trove, variante OsmAnd (JAR)", "versione": "release obf-runtime di Vela, versione non dichiarata", "github": "", "licenza": "LGPL-2.1"},
+  {"nome": "kXML 2 (JAR)", "versione": "release obf-runtime di Vela, versione non dichiarata", "github": "", "licenza": "BSD"},
+  {"nome": "Google Sans Flex", "versione": "copia inclusa in Vela", "github": "googlefonts/googlesans-flex", "licenza": "OFL-1.1"},
+  {"nome": "Vazirmatn", "versione": "copia inclusa in Vela", "github": "rastikerdar/vazirmatn", "licenza": "OFL-1.1"},
+  {"nome": "Stile Liberty di OpenFreeMap (OpenMapTiles)", "versione": "copia inclusa in Vela", "github": "hyperknot/openfreemap-styles", "licenza": "BSD-3-Clause, disegno CC-BY-4.0"},
+  {"nome": "Elenco e confini dei Comuni italiani, Istat", "versione": "2026", "github": "", "licenza": "CC-BY-4.0"},
+  {"nome": "Telecamere, pedaggi e contorni delle regioni inclusi in Vela", "versione": "81929a85", "github": "PimpinPumpkin/Vela", "licenza": "ODbL-1.0 per la parte da OpenStreetMap"}
+]

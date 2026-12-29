@@ -1,0 +1,47 @@
+comune;indirizzo;frazione;lat;lng;posizione_unica;anncsu;osm
+Perugia;Piazza Matteotti, 26;;43.4574261;12.23984305;no;trovato;manca il numero
+Perugia;via benedetto croce,65;PONTE PATTOLI;43.1119613;12.3890104;no;trovato;manca la via
+Perugia;Via Dell' Ala, 15/D;PONTE FELCINO;43.1119613;12.3890104;no;trovato;trovato
+Perugia;Via Bellini, 36;;43.1119613;12.3890104;no;trovato;manca la via
+Perugia;Via della Cooperativa, 5;MUGNANO;43.1119613;12.3890104;no;trovato;manca il numero
+Perugia;Via Della Pallotta, 5/O;;43.0960560159098;12.3929331607156;si;trovato;manca il numero
+Perugia;Strada Ponte Felcino - Ponte Pattoli, 11/L;;43.1119613;12.3890104;no;trovato;manca il numero
+Perugia;Strada Trasimeno Ovest 159z18;Olmo;43.1119613;12.3890104;no;illeggibile;illeggibile
+Itri;Via Italo Balbo, 72/b;;41.3047116514784;13.5276240938302;no;manca il numero;manca il numero
+Itri;Piazza Incoronazione, 21;;41.3047116514784;13.5276240938302;no;trovato;manca la via
+Monsampolo del Tronto;Via Reginaldo Binni, 6;;42.898388;13.79126;si;manca la via;manca la via
+Monsampolo del Tronto;Via NINO BIXIO, 8;Stella di Monsampolo;42.8998055471251;13.7955813078582;si;trovato;trovato
+Bologna;Via De Nicola, 1;;44.57882645;11.361657;si;trovato;trovato
+Bologna;Via Ferrarese, 153/a;;44.5261236220982;11.3629965956913;no;trovato;manca il numero
+Bologna;Viale PIETRAMELLARA, 20/A;;44.4983815181188;11.3332029718387;no;manca il numero;manca il numero
+Bologna;Via Deledda, 26;;44.5515073;11.4503008;si;trovato;trovato
+Bologna;Via Stendhal, 5/a;;44.4983815181188;11.3332029718387;no;trovato;manca il numero
+Bologna;Via della Battaglia, 25;;44.4651232263833;11.3776763239141;si;trovato;trovato
+Bologna;Via M. Emilio Lepido, 222/2;;44.5273569;11.2462292;si;illeggibile;illeggibile
+Bologna;Via del Lavoro, 19;;44.2530397699693;11.5470617931899;si;trovato;trovato
+Voghera;Piazza Duomo, 35;;44.9927364126901;9.00910040130419;no;trovato;manca il numero
+Voghera;Via emilia, 251;;44.9943560853702;9.01118436040346;no;manca il numero;trovato
+Voghera;Via Plana, 55;;44.99425165;9.00853145;si;manca il numero;manca il numero
+Voghera;Via Emilia, 94;;45.0082967879377;9.01360973278542;no;manca il numero;trovato
+Voghera;Piazza Duomo, 16;;44.9927364126901;9.00910040130419;no;trovato;trovato
+Voghera;Via Giuseppe Garibaldi, 61;;44.9910302930793;9.01448306324902;si;trovato;trovato
+Voghera;Via del Lavoro, 11;;44.9933080856344;8.99718217407278;si;manca la via;manca la via
+Voghera;Via Emilia, 41;;44.9943560853702;9.01118436040346;no;trovato;trovato
+Ottone;Piazza Vittoria, 40;;44.6275177345988;9.30186141267016;si;trovato;manca la via
+Messina;Via Madonna delle Grazie, 1;Villaggio Camaro Superiore;37.920836681263;15.3463879632069;si;senza posizione;manca la via
+Messina;Stradale 114 Km 4,750 Via Giorgio La Pira, 20;;38.1940297;15.554114;no;manca la via;manca la via
+Messina;Via Nuova, 21;Torre Faro;38.2651115048784;15.6409273200141;si;senza posizione;trovato
+Messina;Viale San Martino, 166 Ang. Via N.bixio;;38.1938137;15.5540152;no;illeggibile;illeggibile
+Messina;Via MICHELANGELO RIZZO, 33;GIAMPILIERI SUPERIORE;38.1940297;15.554114;no;manca il numero;manca la via
+Messina;Via Nazionale, 237;Briga Marina;38.1033338749771;15.5072358706301;no;manca la via;manca la via
+Messina;Viale Boccetta is.381, 20;;38.1940297;15.554114;no;manca la via;manca la via
+Messina;Via SANTA CECILIA angolo Via CEsare Battisti,, 125;;38.1797209;15.5506209;si;senza posizione;trovato
+Casarano;Via Mazzini, 56;;40.0125684404818;18.1676552517795;si;trovato;trovato
+Casarano;Viale Francesco Ferrari, 100;;40.0183009789219;18.1744427735281;no;trovato;manca il numero
+Casarano;Via Carlo Magno, 36;;40.0142388888137;18.1602086995873;si;manca il numero;trovato
+Casarano;Via Solferino Ang. Via Poerio, 138;;40.0071368;18.1533201;si;manca la via;manca la via
+Casarano;Via CAVOUR, 5;;40.0183009789219;18.1744427735281;no;manca il numero;manca la via
+Casarano;Via CALATAFIMI, 40;;40.0183009789219;18.1744427735281;no;trovato;manca il numero
+Piano di Sorrento;Piazza della Repubblica, 24;;40.6335062243582;14.4089632563956;si;senza posizione;trovato
+Piano di Sorrento;Corso Italia, 261;;40.6371559512401;14.4097031188284;no;senza posizione;trovato
+Piano di Sorrento;Corso Italia, 88;;40.6371559512401;14.4097031188284;no;senza posizione;trovato
