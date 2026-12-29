@@ -762,6 +762,10 @@ route built for it. The full drive is built only when Google does not answer.
 
 ### Riding a GPX track
 
+Ortix Mappe does not start a ride from a file: an opened `.gpx` is drawn and framed, with no route
+and no request to any server ([SPEC 4.3](../../SPEC.md#riding-a-gpx-track)). What follows describes
+Vela's ride, which stays in the code.
+
 Open or share a `.gpx` file with Vela and it plans a bike trip from the start of the track to
 its end. Vela does no routing of its own: start somewhere else and the route is still the
 track, and guidance starts when you reach it.

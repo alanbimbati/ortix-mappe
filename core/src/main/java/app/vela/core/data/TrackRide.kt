@@ -81,7 +81,7 @@ object TrackRide {
     /** The heading before and after a jog is taken over this much of the line. */
     const val JOG_SIDE_M = 25.0
 
-    class Track(val name: String, val line: List<LatLng>) {
+    class Track(val name: String, val line: List<LatLng>, val showOnly: Boolean = false) {
         val cum: DoubleArray = RouteProjection.cumulative(line)
         val length: Double get() = cum.lastOrNull() ?: 0.0
         @Volatile internal var matched: Route? = null
@@ -104,6 +104,13 @@ object TrackRide {
         return Track(name, pts).also { active = it }
     }
 
+    /** Ortix: keeps [line] only to be drawn. No route is matched or served for it, so it goes to no server. */
+    fun show(name: String, line: List<LatLng>): Track? {
+        val pts = thin(line)
+        if (pts.size < 2) return null
+        return Track(name, pts, showOnly = true).also { active = it }
+    }
+
     private suspend fun matchedOf(t: Track, http: OkHttpClient): Route =
         t.matched ?: t.lock.withLock { t.matched ?: withContext(Dispatchers.IO) { match(http, t) }.also { t.matched = it } }
 
@@ -115,7 +122,7 @@ object TrackRide {
     /** The routes for a bicycle request to [destination]: the whole matched track, or null when no
      *  track is being ridden or the request does not end at it. */
     suspend fun routeFor(http: OkHttpClient, destination: LatLng, waypoints: List<LatLng>): List<Route>? {
-        val t = active ?: return null
+        val t = active?.takeUnless { it.showOnly } ?: return null
         if (waypoints.isNotEmpty() || t.line.last().distanceTo(destination) > END_M) return null
         return listOf(matchedOf(t, http).copy(source = RouteSource.VALHALLA, savedName = t.name, made = "$MADE ${t.matchNote}"))
     }

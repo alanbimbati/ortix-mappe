@@ -67,6 +67,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.foundation.background
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest
 import org.maplibre.android.geometry.LatLng as MLLatLng
 import org.maplibre.android.geometry.LatLngBounds as MLLatLngBounds
@@ -3540,6 +3541,25 @@ fun VelaMapView(
         runCatching {
             flightDepth[0]++
             cam.animateCamera(CameraUpdateFactory.newLatLngZoom(MLLatLng(loc.lat, loc.lng), browseZoom()), 650, flightCb())
+        }
+    }
+
+    // Ortix: a GPX track that is only shown is framed whole, again while its sheet is still settling.
+    val shownTrack = app.vela.core.data.TrackRide.active?.takeIf { it.showOnly }
+    val framedTrack = remember { arrayOf<Any?>(null, 0L) }
+    LaunchedEffect(shownTrack, mapRef, cameraBottomInsetPx) {
+        val t = shownTrack ?: return@LaunchedEffect
+        val cam = mapRef ?: return@LaunchedEffect
+        didLaunchCenter[0] = true
+        val now = android.os.SystemClock.elapsedRealtime()
+        if (framedTrack[0] !== t) { framedTrack[0] = t; framedTrack[1] = now }
+        if (now - framedTrack[1] as Long > 5_000L) return@LaunchedEffect
+        delay(900) // after the fly to the sheet's own point
+        val bounds = MLLatLngBounds.Builder().also { b -> t.line.forEach { b.include(MLLatLng(it.lat, it.lng)) } }
+        val fp = fitPaddingBeside(cam.width.toInt(), cam.height.toInt(), cameraLeftInsetPx, cameraTopInsetPx, cameraBottomInsetPx, 140, mapButtonsPx)
+        runCatching {
+            flightDepth[0]++
+            cam.animateCamera(CameraUpdateFactory.newLatLngBounds(bounds.build(), fp[0], fp[1], fp[2], fp[3]), 700, flightCb())
         }
     }
 
@@ -11499,7 +11519,7 @@ private fun applyData(
     // A GPX track ride (TrackRide): a route that ends at the loaded track is drawn with the solid
     // line, not the walk/bike dots, and the whole track stays drawn under it, after arrival too.
     val gpxTrack = app.vela.core.data.TrackRide.active
-    val onGpxTrack = gpxTrack != null && route.size >= 2 &&
+    val onGpxTrack = gpxTrack != null && !gpxTrack.showOnly && route.size >= 2 &&
         gpxTrack.line.last().distanceTo(route.last()) <= app.vela.core.data.TrackRide.END_M
     val routeDashed = routeDashedIn && !onGpxTrack
     applyGpxTrack(style, context, gpxTrack)

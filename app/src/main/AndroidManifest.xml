@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!-- Location is AOSP-only (LocationManager); no Play Services needed. -->
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
@@ -40,6 +40,8 @@
          silent on a targetSdk-30+ build. Declares we need to see + use TTS engines
          (the dialer/share/map intents resolve via startActivity, no query needed). -->
     <queries>
+        <!-- Ortix: the map bridge reads the caller's certificate. -->
+        <package android:name="com.velocitrack.app" />
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE" />
         </intent>
@@ -70,6 +72,14 @@
         android:theme="@style/Theme.Vela">
 
         <!-- Files the user shares (an export, a trip) go out through a content:// URI. -->
+        <!-- Ortix: map bridge for Ortix Moto, read only. No permission: PonteProvider checks the
+             caller's package and signing certificate on every call (docs/PONTE.md). -->
+        <provider
+            android:name="it.ortix.mappe.ponte.PonteProvider"
+            android:authorities="it.ortix.mappe.ponte"
+            android:exported="true"
+            tools:ignore="ExportedContentProvider" />
+
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.fileprovider"

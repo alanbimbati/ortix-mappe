@@ -2688,6 +2688,20 @@ class MapViewModel @Inject constructor(
     init { app.vela.ui.SearchActions.openNow = ::searchOpenNow }
 
     // Ortix: after a house number region is downloaded or updated, what is listed is asked again.
+    // Ortix: the shown GPX track leaves the map when the sheet opened for it closes or another place takes it.
+    init {
+        viewModelScope.launch {
+            var prima: String? = null
+            _state.map { it.selected?.id }.distinctUntilChanged().collect { ora ->
+                val t = app.vela.core.data.TrackRide.active
+                if (t?.showOnly == true && prima == "pin:${t.line.first().lat},${t.line.first().lng}" && ora != prima) {
+                    app.vela.core.data.TrackRide.clear()
+                }
+                prima = ora
+            }
+        }
+    }
+
     init {
         viewModelScope.launch {
             it.ortix.mappe.civici.GestoreCivici.stato.map { s -> s.pronte }.distinctUntilChanged().drop(1).collect {
@@ -5867,7 +5881,8 @@ class MapViewModel @Inject constructor(
         _state.update { it.copy(openSavedRouteId = null) }
         // Backing out of a GPX track's trip unloads the track: a later bike trip to the same place
         // is routed as usual, and the track is no longer drawn.
-        app.vela.core.data.TrackRide.clear()
+        // Ortix: a track that is only shown goes with its own sheet, not with a trip.
+        if (app.vela.core.data.TrackRide.active?.showOnly != true) app.vela.core.data.TrackRide.clear()
         // Backing out of a link's trip while its places load stops the lookups too.
         linkTripJob?.cancel()
         clearLinkTrip()
@@ -7610,9 +7625,10 @@ class MapViewModel @Inject constructor(
         if (!ok) flashStatus(appContext.getString(R.string.trip_shortcut_unsupported))
     }
 
-    /** A GPX file opened in Vela (TrackRide): its track becomes a bicycle trip from its start to its
-     *  end, answered by the track itself, and the chooser opens on it. */
+    /** A GPX file opened in Vela: its track is drawn and framed, with no route asked for and nothing
+     *  sent to any server (Ortix, docs/PONTE.md). */
     fun openGpxFile(uri: android.net.Uri) {
+        launchLink = true // before the file is read, so the start view leaves the camera alone
         viewModelScope.launch {
             val text = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
                 runCatching {
@@ -7628,16 +7644,13 @@ class MapViewModel @Inject constructor(
             // Parsed off the main thread: a long track is megabytes of XML.
             val (name, line) = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { app.vela.core.data.GpxTrack.parse(text) }
             val label = name ?: appContext.getString(R.string.mapvm_gpx_track)
-            val t = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { app.vela.core.data.TrackRide.start(label, line) }
+            if (_state.value.navigating) return@launch // a drive keeps the map
+            clearRoute()
+            val t = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { app.vela.core.data.TrackRide.show(label, line) }
             if (t == null) { flashStatus(appContext.getString(R.string.mapvm_gpx_unreadable)); return@launch }
-            flashStatus(appContext.getString(R.string.mapvm_gpx_matching, label), 6000L)
-            // The trip runs from the track's start to its end, and Start begins it on the track
-            // from wherever the rider is (startNav skips its plan-from-here step for a track).
-            val start = t.line.first(); val end = t.line.last()
-            openTripShortcut(listOf(
-                Place(id = "pin:${start.lat},${start.lng}", name = appContext.getString(R.string.mapvm_gpx_start, label), location = start),
-                Place(id = "pin:${end.lat},${end.lng}", name = appContext.getString(R.string.mapvm_gpx_end, label), location = end),
-            ), TravelMode.BICYCLE)
+            // Ortix: the track is only shown. Its sheet sits on the first point; closing it removes the line.
+            val start = t.line.first()
+            selectPlace(Place(id = "pin:${start.lat},${start.lng}", name = label, location = start), lookup = false)
         }
     }
 

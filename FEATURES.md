@@ -186,11 +186,10 @@ What Vela Maps does today, one line per feature. How each one works is in [SPEC.
 - Walking uses the open foot router, its sidewalks named after their streets from the map, and a
   crossing between two sidewalks is no turn. The dots already walked or ridden past turn gray. A walk started a corner or two along says nothing of
   the corners behind. "Bike routes prefer bike lanes and quiet streets" is on by default.
-- Ride a GPX track: open or share a `.gpx` file with Vela and the trip to its end follows the
-  track with spoken turns, drawn solid with the whole track shown in purple and a green pin at
-  its start. The voice says "Go to the start of the route", "Route started", "Left the route"
-  and "Following the route". Leaving the track does not reroute; prompts resume where you
-  rejoin it.
+- Open or share a `.gpx` file with Ortix Mappe to see its track on the map, framed whole, with a
+  green pin at its start. No route is calculated and the track is sent nowhere.
+- Ortix Moto can draw its rides over the maps already downloaded here (read-only, no second
+  download).
 - A step list before you start. Tap a step to see it on the map.
 - "Save this route" keeps a route and offers it as "Your route" for the same trip, named
   "<start> to <end>" when the trip was planned from a place. Opened again, it starts from that

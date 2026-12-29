@@ -46,6 +46,23 @@ dei risultati sono tolti: quei dati arrivavano solo da Google. I generi dei luog
 
 Overpass e Transitous non sono nell'elenco. Transitous chiede codice pubblico e un contatto, che oggi mancano.
 
+## Ponte mappe (`ponte/`)
+
+`PonteProvider` (`it.ortix.mappe.ponte`) fa leggere a Ortix Moto le regioni scaricate, i caratteri, i simboli e lo
+stile. Il contratto è `docs/ponte-mappe.md` di Ortix Moto, versione 1; intento e criteri sono in `docs/PONTE.md`.
+
+- Sola lettura, senza rete. Espone `/stato`, `/regioni` e i file elencati nel contratto: mai posizione, ricerche,
+  preferiti o civici.
+- A ogni chiamata controlla pacchetto e certificato del chiamante (`Ponte.AMMESSI`). Non usa permessi Android.
+- Le regole stanno in `Ponte`, senza Android, con le loro prove in `PonteTest`.
+- Un archivio è elencato solo se la testata si legge e il file è lungo quanto dichiara. Un aggiornamento a patch
+  di Vela riscrive l'archivio sul posto: chi lo sta leggendo deve riaprirlo.
+
+## Traccia GPX
+
+Un file aperto da un'altra app si vede soltanto (`TrackRide.show`): linea, inquadratura e scheda col nome. Nessun
+percorso e nessuna richiesta di rete.
+
 ## Sincronizzazione (`sync/`)
 
 | File | Contenuto |

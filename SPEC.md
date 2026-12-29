@@ -2479,13 +2479,14 @@ REJOIN_FIXES           2   fixes in a row on the line before a left route is fol
   (`GPX_MAX_BYTES`) is not read. The file is read on the IO thread and parsed off the main
   thread. `GpxTrack.parse` takes the `trkpt` points, or the `rtept` points when there is no
   track.
-  `MapViewModel.openGpxFile` starts `TrackRide` and opens a bicycle trip from the track's first
-  point ("Start of <name>") to its last point ("End of <name>"). Start begins the drive on the
-  track from wherever the phone is: `startNav` skips its plan-from-here step (`START_FROM_ME_M`)
-  for a track route.
-- `TrackRide` lives in the process and is not saved. It holds one track at a time, until the
-  drive ends (`NavController.stopNav`) or the trip is closed without one (`clearRoute`):
-  `TrackRide.clear` then unloads it, so a later bike trip to the same place is routed as usual.
+  `MapViewModel.openGpxFile` only shows the track (`TrackRide.show`, `Track.showOnly`): no route is
+  asked for, nothing of the track goes to any server, the directions do not open. The line is drawn
+  as below and framed whole, and a sheet with the track's name sits on its first point
+  (`docs/PONTE.md`). While a drive is running the file is ignored.
+- A shown track lives in the process and is not saved. It leaves the map when its sheet closes or
+  another place takes the sheet.
+- The matching and riding described below (`TrackRide.start`) stay in the code and in its tests;
+  nothing in the app starts them.
 - On the first route request the track is matched piece by piece. Each piece goes to
   `ValhallaRouter.match` with `costing: bicycle` and `ignore_oneways` (the rider's own line rides
   a one-way street either way; obeying it, the matcher loops around the block and the match is
