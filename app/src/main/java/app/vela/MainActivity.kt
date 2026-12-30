@@ -148,6 +148,7 @@ class MainActivity : ComponentActivity() {
     }
 
     /** A portrait-ish mini map, Google's PiP proportions. */
+    @androidx.annotation.RequiresApi(android.os.Build.VERSION_CODES.O)
     private fun pipParams(autoEnter: Boolean): android.app.PictureInPictureParams {
         val b = android.app.PictureInPictureParams.Builder()
             .setAspectRatio(android.util.Rational(3, 4))
@@ -183,7 +184,8 @@ class MainActivity : ComponentActivity() {
         @Suppress("DEPRECATION")
         super.onUserLeaveHint()
         // Pre-Android-12 manual PiP entry (12+ auto-enters via the params above).
-        if (android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.S &&
+        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O &&
+            android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.S &&
             vm.state.value.navigating && !app.vela.car.CarBridge.live
         ) {
             runCatching { enterPictureInPictureMode(pipParams(true)) }

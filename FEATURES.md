@@ -188,8 +188,16 @@ What Vela Maps does today, one line per feature. How each one works is in [SPEC.
   the corners behind. "Bike routes prefer bike lanes and quiet streets" is on by default.
 - Open or share a `.gpx` file with Ortix Mappe to see its track on the map, framed whole, with a
   green pin at its start. No route is calculated and the track is sent nowhere.
-- Ortix Moto can draw its rides over the maps already downloaded here (read-only, no second
-  download).
+- Ortix Moto can draw its rides over the maps already on the phone: region maps, saved areas and
+  the places already looked at (read-only, no second download).
+- Offline maps downloads a region's map on its own, without routing, search or buildings, with its
+  size shown first and a confirmation away from unmetered Wi-Fi.
+- Offline maps lists what Ortix Moto can use.
+- Ortix Moto can read the fixed speed cameras of the regions on the phone, and a region's map
+  download brings them along.
+- With the Ortix app installed, the shared folder defaults to `Ortix/Mappe`, offered once, and Ortix
+  shares it with other devices.
+- The shared folder page shows Syncthing's state as Ortix sees it: devices, up to date, conflicts.
 - A step list before you start. Tap a step to see it on the map.
 - "Save this route" keeps a route and offers it as "Your route" for the same trip, named
   "<start> to <end>" when the trip was planned from a place. Opened again, it starts from that

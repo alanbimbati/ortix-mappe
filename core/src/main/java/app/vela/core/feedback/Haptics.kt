@@ -40,7 +40,7 @@ class Haptics @Inject constructor(
             isRight(type) -> longArrayOf(0, 110, 90, 110, 90, 110)   // three short pulses = RIGHT
             else -> longArrayOf(0, 300)                              // one buzz = straight / other
         }
-        runCatching { v.vibrate(VibrationEffect.createWaveform(pattern, -1)) }
+        buzz(v, pattern)
     }
 
     /** Off-route buzz, fired alongside the spoken "Rerouting" (and just as sparsely — the caller's
@@ -50,7 +50,7 @@ class Haptics @Inject constructor(
     fun reroute(mode: TravelMode) {
         if (!enabled(mode)) return
         val v = vibrator?.takeIf { it.hasVibrator() } ?: return
-        runCatching { v.vibrate(VibrationEffect.createWaveform(longArrayOf(0, 60, 60, 60, 60, 60, 90, 320), -1)) }
+        buzz(v, longArrayOf(0, 60, 60, 60, 60, 60, 90, 320))
     }
 
     /** A stop on the drive reached, with the spoken "You've reached <stop>" and its card: a short
@@ -59,7 +59,18 @@ class Haptics @Inject constructor(
     fun stopReached(mode: TravelMode) {
         if (!enabled(mode)) return
         val v = vibrator?.takeIf { it.hasVibrator() } ?: return
-        runCatching { v.vibrate(VibrationEffect.createWaveform(longArrayOf(0, 120, 100, 450), -1)) }
+        buzz(v, longArrayOf(0, 120, 100, 450))
+    }
+
+    private fun buzz(v: Vibrator, pattern: LongArray) {
+        runCatching {
+            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
+                v.vibrate(VibrationEffect.createWaveform(pattern, -1))
+            } else {
+                @Suppress("DEPRECATION")
+                v.vibrate(pattern, -1)
+            }
+        }
     }
 
     private fun isLeft(t: ManeuverType) = t in LEFTS

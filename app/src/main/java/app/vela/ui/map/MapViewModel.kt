@@ -1,5 +1,7 @@
 package app.vela.ui.map
 
+import app.vela.core.location.bearingAccuracyOrNull
+import app.vela.core.location.speedAccuracyOrNull
 import app.vela.ui.place.isListing
 import app.vela.ui.place.LinkTrip
 import android.content.Context
@@ -1280,9 +1282,9 @@ class MapViewModel @Inject constructor(
                     app.vela.core.location.GuidanceFix.take(
                         rawHere, fixRtNanos / 1e9, if (loc.hasAccuracy()) loc.accuracy.toDouble() else null,
                         if (loc.hasSpeed()) loc.speed.toDouble() else null,
-                        if (loc.hasSpeedAccuracy()) loc.speedAccuracyMetersPerSecond.toDouble() else null,
+                        loc.speedAccuracyOrNull()?.toDouble(),
                         if (loc.hasBearing()) loc.bearing.toDouble() else null,
-                        if (loc.hasBearingAccuracy()) loc.bearingAccuracyDegrees.toDouble() else null,
+                        loc.bearingAccuracyOrNull()?.toDouble(),
                         still = app.vela.core.location.Stillness.still,
                     )
                 } else null
@@ -1293,9 +1295,9 @@ class MapViewModel @Inject constructor(
                     dotFix.gps(
                         rawHere, fixRtNanos / 1e9, if (loc.hasAccuracy()) loc.accuracy.toDouble() else null,
                         if (loc.hasSpeed()) loc.speed.toDouble() else null,
-                        if (loc.hasSpeedAccuracy()) loc.speedAccuracyMetersPerSecond.toDouble() else null,
+                        loc.speedAccuracyOrNull()?.toDouble(),
                         if (loc.hasBearing()) loc.bearing.toDouble() else null,
-                        if (loc.hasBearingAccuracy()) loc.bearingAccuracyDegrees.toDouble() else null,
+                        loc.bearingAccuracyOrNull()?.toDouble(),
                         still = app.vela.core.location.Stillness.still,
                     )
                 } else {
@@ -11335,6 +11337,45 @@ class MapViewModel @Inject constructor(
      *  improvement on nothing, so failing to get it changes nothing. */
     private suspend fun ensureWorldBasemap() {
         runCatching { basemapStore.ensureWorld(app.vela.core.config.VelaLinks.worldBasemap()) }
+    }
+
+    // Ortix Mappe: a region's map on its own, without routing, search or buildings (docs/PONTE.md).
+
+    suspend fun regionMapCatalog(): List<app.vela.offline.PmtilesRegionStore.Region>? =
+        runCatching { basemapStore.manifestOrNull(app.vela.core.config.VelaLinks.basemapManifest()) }.getOrNull()
+            ?.filter { it.id != app.vela.offline.BasemapTileStore.WORLD_ID }
+
+    fun regionMapInstalled(): Set<String> = basemapStore.installedIds()
+
+    fun regionMapRev(id: String): Int = basemapStore.installedRev(id)
+
+    /** Downloads, or replaces with a newer bake, the map of [region]. */
+    fun downloadRegionMap(region: app.vela.offline.PmtilesRegionStore.Region) {
+        if (_state.value.routingDownloadingId != null) return
+        regionCancel.set(false)
+        val id = "map:${region.id}"
+        _state.update { it.copy(routingDownloadingId = id, regionDownloadName = region.name, regionFileStep = 2, regionFilePct = 0) }
+        downloadLaunch(region.name) {
+            val ok = basemapStore.download(region, replace = true, active = { !regionCancel.get() }) { pct ->
+                _state.update { it.copy(regionFilePct = pct) }
+            }
+            if (ok) {
+                app.vela.offline.GlyphPackStore.ensureInstalled(appContext, http)
+                ensureWorldBasemap()
+                refreshBasemapArchive()
+                // The region's lights, stop signs and fixed speed cameras: small, and Ortix Moto reads them.
+                runCatching { app.vela.data.RoadFeatures.fetchRegion(appContext, app.vela.core.config.VelaLinks.roadFeaturesManifest(), region.id) }
+            }
+            _state.update { it.copy(routingDownloadingId = null, regionDownloadName = null, regionFileStep = null) }
+            if (!regionCancel.get()) {
+                showStatus(appContext.getString(if (ok) R.string.mapvm_region_ready else R.string.mapvm_region_incomplete, region.name))
+            }
+        }
+    }
+
+    fun deleteRegionMap(id: String) {
+        basemapStore.delete(id)
+        refreshBasemapArchive()
     }
 
     /** The smallest basemap archive covering ([lat],[lng]), pulled with a viewport download. */

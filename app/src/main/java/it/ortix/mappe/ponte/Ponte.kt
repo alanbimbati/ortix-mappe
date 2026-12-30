@@ -34,9 +34,25 @@ object Ponte {
     )
 
     private val ID = Regex("[a-z0-9_-]+")
-    private val PILE = setOf("Noto Sans Regular", "Noto Sans Italic", "Noto Sans Bold")
-    private val INTERVALLO = Regex("[0-9]{1,6}-[0-9]{1,6}\\.pbf")
+    val PILE = setOf("Noto Sans Regular", "Noto Sans Italic", "Noto Sans Bold")
+    val INTERVALLO = Regex("[0-9]{1,6}-[0-9]{1,6}\\.pbf")
     val SIMBOLI = setOf("ofm.json", "ofm.png", "ofm@2x.json", "ofm@2x.png")
+
+    class Strada(val id: String, val sud: Double, val ovest: Double, val nord: Double, val est: Double, val file: File)
+
+    /**
+     * I file degli elementi della strada (semafori, stop, autovelox fissi) in [cartella]: `<id>.bin`,
+     * testo gzip. Il rettangolo sta in `<id>.box` (`sud,ovest,nord,est`); senza, quattro zeri.
+     */
+    fun strade(cartella: File): List<Strada> =
+        cartella.listFiles { f -> f.isFile && f.extension == "bin" && f.length() > 2 && ID.matches(f.nameWithoutExtension) }.orEmpty()
+            .filter { f -> runCatching { f.inputStream().use { it.read() == 0x1f && it.read() == 0x8b } }.getOrDefault(false) }
+            .map { f ->
+                val b = runCatching { File(cartella, f.nameWithoutExtension + ".box").readText().trim().split(',').map(String::toDouble) }
+                    .getOrNull()?.takeIf { it.size == 4 && it.all(Double::isFinite) } ?: listOf(0.0, 0.0, 0.0, 0.0)
+                Strada(f.nameWithoutExtension, b[0], b[1], b[2], b[3], f)
+            }
+            .sortedBy { it.id }
 
     /** Gli archivi completi in [cartella]; di più copie di una regione (`id@n`) vale la più nuova che è completa. */
     fun regioni(cartella: File): List<Regione> =

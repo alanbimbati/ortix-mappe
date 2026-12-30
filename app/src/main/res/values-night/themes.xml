@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- DARK variant of the pre-Compose window theme (issue #280: the launch window was white on a
          dark-themed phone). The base Theme.Vela parents android:Theme.Material.Light, which is
          fixed at build time, so a night-qualified copy is the only way this window can be dark -
@@ -12,6 +12,6 @@
     <style name="Theme.Vela" parent="android:Theme.Material.NoActionBar">
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
-        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="27">shortEdges</item>
     </style>
 </resources>

@@ -106,4 +106,21 @@ class PonteTest {
         assertTrue(scritte > 0)
         assertNull(Ponte.stile("non è json"))
     }
+
+    @Test fun elencaIFileDellaStradaConIlLoroRettangolo() {
+        val d = cartella.newFolder("roadfeatures")
+        val gzip = byteArrayOf(0x1f, 0x8b.toByte(), 8, 0)
+        java.io.File(d, "us-california-norcal.bin").writeBytes(gzip)
+        java.io.File(d, "us-california-norcal.box").writeText("38.3,-122.0,38.9,-121.2")
+        java.io.File(d, "delaware.bin").writeBytes(gzip)
+        java.io.File(d, "non-gzip.bin").writeText("testo")
+        java.io.File(d, "Nome Strano.bin").writeBytes(gzip)
+        java.io.File(d, "delaware.updated").writeText("x")
+        val s = Ponte.strade(d)
+        org.junit.Assert.assertEquals(listOf("delaware", "us-california-norcal"), s.map { it.id })
+        org.junit.Assert.assertEquals(0.0, s[0].sud, 0.0)
+        org.junit.Assert.assertEquals(-122.0, s[1].ovest, 0.0)
+        org.junit.Assert.assertEquals(38.9, s[1].nord, 0.0)
+        org.junit.Assert.assertTrue(Ponte.strade(java.io.File(d, "manca")).isEmpty())
+    }
 }

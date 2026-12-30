@@ -78,6 +78,8 @@ internal fun OfflineSettingsScreen(vm: MapViewModel, onBack: () -> Unit, onClose
         // -1 = not loaded yet; used only to decide the "saved areas predate offline addresses" nudge below.
         var offlineAddrCount by remember { mutableStateOf(-1) }
         LaunchedEffect(Unit) { vm.offlineAddressCount { offlineAddrCount = it } }
+        // Ortix Mappe: what Ortix Moto can read, and a region's map on its own.
+        it.ortix.mappe.ui.MappeRegioni(vm, state, regions.size)
         SettingsGroup(title = stringResource(R.string.settings_offline_map_area)) {
         FilledTonalButton(
             // The top focusable control: Back routes its DOWN here, UP from here goes back to Back.

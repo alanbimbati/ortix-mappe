@@ -1,5 +1,6 @@
 package app.vela.car
 
+import app.vela.core.location.bearingAccuracyOrNull
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.ColorMatrix
@@ -732,7 +733,7 @@ class CarMapRenderer(
                 val courseOk = fixCourse != null && speedMps > STOPPED_MPS && (!wide || speedMps >= app.vela.core.location.Stillness.SLOW_MPS)
                 // A stationary or low-confidence bearing is noise (bAcc seen at 134 degrees while
                 // parked); that spun the map, so the arrow takes the course only past this gate.
-                val trustCourse = courseOk && (!loc.hasBearingAccuracy() || loc.bearingAccuracyDegrees <= 45f)
+                val trustCourse = courseOk && (loc.bearingAccuracyOrNull()?.let { it <= 45f } ?: true)
                 // With no route and `roadHeading` on, the road the car is on turns the arrow and the
                 // view, and the glide runs along it (#1131).
                 val roadCrs = roadSteer(here, speedMps, if (trustCourse) fixCourse else null, nowMs)

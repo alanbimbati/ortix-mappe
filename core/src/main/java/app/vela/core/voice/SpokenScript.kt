@@ -49,11 +49,13 @@ object SpokenScript {
     // Transliterator instances are not thread-safe; nav prompts fire ~once per maneuver on the main
     // thread, so a lazily-built, synchronized single instance is plenty (and avoids per-call setup).
     private val latinizer: Transliterator? by lazy {
-        runCatching { Transliterator.getInstance("Any-Latin; Latin-ASCII") }.getOrNull()
+        if (android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.Q) null
+        else runCatching { Transliterator.getInstance("Any-Latin; Latin-ASCII") }.getOrNull()
     }
 
     /** Romanize the runs of [text] that the [voiceLang] voice can't pronounce. No-op (returns [text]
      *  unchanged) when every run is in the voice's own script or Latin, or if ICU is unavailable. */
+    @android.annotation.SuppressLint("NewApi") // latinizer is null below Android 10
     fun forVoice(text: String, voiceLang: String?): String {
         val tl = latinizer ?: return text
         return forVoice(text, voiceLang) { run ->

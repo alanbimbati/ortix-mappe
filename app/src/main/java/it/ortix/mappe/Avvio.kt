@@ -25,7 +25,7 @@ object Avvio {
             AppVisibility.foreground.first { it }
             AppVisibility.foreground.collect {
                 Civici.inglese = inglese()
-                if (OrtixSync.stato.value.cartella != null) OrtixSync.sincronizza(a)
+                if (OrtixSync.stato.value.cartella != null) OrtixSync.sincronizza(a) else OrtixSync.daOrtix(a)
             }
         }
     }

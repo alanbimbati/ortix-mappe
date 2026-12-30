@@ -48,8 +48,8 @@ Overpass e Transitous non sono nell'elenco. Transitous chiede codice pubblico e 
 
 ## Ponte mappe (`ponte/`)
 
-`PonteProvider` (`it.ortix.mappe.ponte`) fa leggere a Ortix Moto le regioni scaricate, i caratteri, i simboli e lo
-stile. Il contratto è `docs/ponte-mappe.md` di Ortix Moto, versione 1; intento e criteri sono in `docs/PONTE.md`.
+`PonteProvider` (`it.ortix.mappe.ponte`) fa leggere a Ortix Moto le regioni scaricate, le aree salvate, le zone già
+guardate, i caratteri, i simboli e lo stile. Il contratto è `docs/ponte-mappe.md` di Ortix Moto, versione 1; intento e criteri sono in `docs/PONTE.md`.
 
 - Sola lettura, senza rete. Espone `/stato`, `/regioni` e i file elencati nel contratto: mai posizione, ricerche,
   preferiti o civici.
@@ -57,6 +57,17 @@ stile. Il contratto è `docs/ponte-mappe.md` di Ortix Moto, versione 1; intento 
 - Le regole stanno in `Ponte`, senza Android, con le loro prove in `PonteTest`.
 - Un archivio è elencato solo se la testata si legge e il file è lungo quanto dichiara. Un aggiornamento a patch
   di Vela riscrive l'archivio sul posto: chi lo sta leggendo deve riaprirlo.
+- `/strada` elenca i file `files/roadfeatures/<id>.bin` (semafori, stop, autovelox fissi; testo gzip) e `/strada/<id>`
+  li apre: Ortix Moto ne prende gli autovelox. Il rettangolo viene da `<id>.box`, scritto allo scaricamento. Lo
+  scaricamento «solo mappa» di una regione prende anche il suo file (`RoadFeatures.fetchRegion`).
+- La colonna `copertura` di `/regioni` vale `regione`, `area` (salvata con «Scarica l'area») o `guardata`.
+- `Salvate` riscrive le tessere di `mbgl-offline.db` in archivi PMTiles in `cache/ponte/salvate`, al massimo 80.000
+  tessere per archivio. Si rifanno quando le tessere cambiano e spariscono con l'area o la cache.
+- Il provider gira nel processo `:ponte`, dove `VelaApp` non avvia niente: MapLibre ha un SQLite proprio e due
+  copie di SQLite nello stesso processo non rispettano i blocchi l'una dell'altra. Il database si apre in sola
+  lettura, con un gestore degli errori vuoto (quello di Android cancellerebbe il file).
+- «Mappe offline» (`ui/MappeRegioni`) interroga il ponte per la riga «disponibili per Ortix Moto» e scarica la
+  sola mappa di una regione (`downloadRegionMap`), senza Wi-Fi solo dopo conferma.
 
 ## Traccia GPX
 
@@ -79,4 +90,30 @@ percorso e nessuna richiesta di rete.
 - Le copie `*.sync-conflict-*` di Syncthing si uniscono e poi si tolgono, dopo la copia di sicurezza.
 - Prima di ogni modifica si salva una copia sul telefono, le ultime 10. «Annulla» riporta all'ultima.
 - `.stfolder` indica che la cartella è di Syncthing. L'app non sa se gli altri dispositivi hanno ricevuto i file.
+- La cartella predefinita è quella che Ortix dà all'app (`Ortix/Mappe`): `OrtixSync.daOrtix` la adotta quando
+  l'app torna in primo piano e nessuna cartella è scelta. La preferenza `cartella` vuota vuol dire «scollegata a
+  mano»: non si adotta più da sola. `PropostaOrtix` chiede una volta di farsela dare (`ortix_proposta`).
+- Lo stato di Syncthing viene da Ortix (`ui/StatoOrtix`), con il client `it/ortix/centro/CentroOrtix.kt` copiato
+  senza modifiche da Ortix 0.9.0. Senza Ortix resta il segnale `.stfolder`.
 - `Cartella` e `Segnale` sono interfacce: un altro fornitore di cartella e stato si aggiunge senza toccare l'unione.
+
+## Android 7.1
+
+`minSdk` è 25 in `app` e `core`, con il desugaring delle librerie Java (`java.time`). Sui telefoni da Android 8 in su non
+cambia niente: ogni chiamata nata con Android 8 ha un controllo di versione e, sotto, la forma più vecchia.
+
+- Fuoco audio della voce e del riconoscimento vocale: sotto Android 8 la richiesta con l'ascoltatore (`VoiceGuide`,
+  `AsrRecognizer`).
+- Vibrazione alle svolte: sotto Android 8 `vibrate(pattern, -1)` (`Haptics`).
+- Precisione di velocità e direzione del GPS: Android 7.1 non la dà, quindi `speedAccuracyOrNull` e
+  `bearingAccuracyOrNull` (`core/location/FixAccuracy.kt`) rispondono null e il filtro usa i suoi valori di riserva.
+- Canali di notifica e servizio in primo piano: creati solo da Android 8; sotto, la notifica semplice.
+- Finestra piccola durante la guida (picture in picture): solo da Android 8.
+- Sblocco chiesto dalla guida sopra la schermata di blocco: sotto Android 8 il flag della finestra; con un blocco sicuro
+  l'azione va ripetuta dopo lo sblocco.
+- Carattere scelto dall'utente: sotto Android 8 è controllato con `Typeface.createFromFile`.
+- Icona: `mipmap-*/ic_launcher.png` per chi non ha le icone adattive.
+- La traslitterazione dei nomi per la voce resta da Android 10, come prima.
+
+`./gradlew :app:lintDebug` con i controlli `NewApi` elenca le chiamate senza controllo di versione. I router OsmAnd
+inclusi come jar non passano da lint.

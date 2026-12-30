@@ -53,6 +53,8 @@ fun VelaRoot(vm: MapViewModel = hiltViewModel()) {
         }
     }
 
+    it.ortix.mappe.ui.PropostaOrtix() // Ortix Mappe: the default folder in Ortix, offered once
+
     val navController = androidx.navigation.compose.rememberNavController()
     val page by navController.currentBackStackEntryAsState()
     val showSettings = page?.destination?.route?.let { it != app.vela.ui.settings.MAP_ROUTE } == true

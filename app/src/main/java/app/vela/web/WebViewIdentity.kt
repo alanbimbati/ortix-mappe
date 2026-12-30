@@ -46,7 +46,7 @@ object WebViewIdentity {
         // this phone's WebView build (they differ between Google's WebView and Vanadium).
         android.util.Log.i(
             "VelaWeb",
-            "identity: webview=" + (runCatching { android.webkit.WebView.getCurrentWebViewPackage() }.getOrNull()?.let { it.packageName + " " + it.versionName } ?: "?") +
+            "identity: webview=" + (runCatching { if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) android.webkit.WebView.getCurrentWebViewPackage() else null }.getOrNull()?.let { it.packageName + " " + it.versionName } ?: "?") +
                 " requestedWith=" + rwResult +
                 " uaMetadata=" + WebViewFeature.isFeatureSupported(WebViewFeature.USER_AGENT_METADATA),
         )

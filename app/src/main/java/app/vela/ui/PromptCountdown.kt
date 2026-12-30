@@ -90,7 +90,8 @@ fun rememberPromptCountdown(
     val timeout by rememberUpdatedState(onTimeout)
     LaunchedEffect(clock, held) {
         if (held || clock.leftMs <= 0L) return@LaunchedEffect
-        val stepped = !android.animation.ValueAnimator.areAnimatorsEnabled()
+        val stepped = android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O &&
+            !android.animation.ValueAnimator.areAnimatorsEnabled()
         val from = clock.leftMs
         val start = withFrameNanos { it }
         while (true) {

@@ -124,6 +124,8 @@ object RoadFeatures {
                     }
                     if (!tmp.renameTo(f)) { tmp.copyTo(f, overwrite = true); tmp.delete() }
                     stampOf(context, region.id).writeText(region.updatedAt)
+                    // Ortix Mappe: the box, for the map bridge, which lists these files to Ortix Moto.
+                    File(dir(context), "${region.id}.box").writeText("${region.s},${region.w},${region.n},${region.e}")
                     true
                 }.getOrDefault(false)
             }
@@ -193,6 +195,13 @@ object RoadFeatures {
         var i = from
         while (i < b.size && b[i] != '\n'.code.toByte()) i++
         return i + 1
+    }
+
+    /** Ortix Mappe: fetch the file of the catalog region [id], so a region downloaded for its map
+     *  has its speed cameras before the map is ever used there. False when the catalog has none. */
+    suspend fun fetchRegion(context: Context, manifestUrl: String, id: String): Boolean {
+        val r = regions(context, manifestUrl).firstOrNull { it.id == id } ?: return false
+        return ensureRegion(context, r)
     }
 
     /** Does the catalog have a region for this spot at all (so a false from ensure* means a failed

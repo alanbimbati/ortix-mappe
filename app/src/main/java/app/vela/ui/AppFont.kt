@@ -172,7 +172,12 @@ object AppFont {
      */
     private fun load(f: File): FontFamily? = runCatching {
         if (f.length() <= 0L) return null
-        android.graphics.Typeface.Builder(f).build() ?: return null
+        // Android 7.1 has no builder: its loader throws on a file it cannot parse.
+        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
+            android.graphics.Typeface.Builder(f).build() ?: return null
+        } else {
+            android.graphics.Typeface.createFromFile(f) ?: return null
+        }
         FontFamily(androidx.compose.ui.text.font.Font(f))
     }.getOrNull()
 

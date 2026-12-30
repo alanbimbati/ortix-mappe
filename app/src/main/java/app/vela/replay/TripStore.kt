@@ -1,5 +1,7 @@
 package app.vela.replay
 
+import app.vela.core.location.bearingAccuracyOrNull
+import app.vela.core.location.speedAccuracyOrNull
 import android.content.Context
 import android.location.Location
 import app.vela.core.model.LatLng
@@ -115,8 +117,8 @@ class TripStore @Inject constructor(
             f.appendText(
                 "${loc.latitude},${loc.longitude},${loc.time},${loc.bearing},${loc.speed}," +
                     "${if (offRoute) 1 else 0},${loc.accuracy},${loc.provider ?: ""},$offRouteHits," +
-                    "${if (loc.hasSpeedAccuracy()) loc.speedAccuracyMetersPerSecond else ""}," +
-                    "${if (loc.hasBearingAccuracy()) loc.bearingAccuracyDegrees else ""},${if (still) 1 else 0}," +
+                    "${loc.speedAccuracyOrNull() ?: ""}," +
+                    "${loc.bearingAccuracyOrNull() ?: ""},${if (still) 1 else 0}," +
                     (sig?.let { String.format(java.util.Locale.US, "%.1f,%d", it.first, it.second) } ?: ",") + ",$wall\n",
             )
             lastFixWallMs = wall

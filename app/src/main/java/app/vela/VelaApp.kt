@@ -65,6 +65,7 @@ class VelaApp : Application(), coil.ImageLoaderFactory {
      */
     override fun onTrimMemory(level: Int) {
         super.onTrimMemory(level)
+        if (processoPonte()) return
         app.vela.ui.MemoryPressure.dispatch(level)
         app.vela.diag.TripNote.add("memory: the system asked for memory back (level $level)")
         if (app.vela.ui.MemoryPressure.isSevere(level)) {
@@ -80,7 +81,15 @@ class VelaApp : Application(), coil.ImageLoaderFactory {
      *  [AppLocale.appResources] (SPEC 9.4). */
     override fun getResources(): android.content.res.Resources = AppLocale.appResources ?: super.getResources()
 
+    /** Ortix Mappe: the map bridge runs in its own process, where none of the app starts. */
+    private fun processoPonte(): Boolean =
+        (if (android.os.Build.VERSION.SDK_INT >= 28) getProcessName()
+        else runCatching { java.io.File("/proc/self/cmdline").readText().substringBefore('\u0000') }.getOrDefault(""))
+            .endsWith(":ponte")
+
+    @android.annotation.SuppressLint("MissingSuperCall") // Hilt injects in super.onCreate, and the bridge needs none of it
     override fun onCreate() {
+        if (processoPonte()) return
         // Before super.onCreate injects anything: a dial read while the graph is built (the
         // fan-out's ambientFanoutPermits) takes the adb override too.
         app.vela.ui.AppTune.install()

@@ -227,7 +227,8 @@ class VoiceGuide @Inject constructor(
     @Volatile var alertsOnly = false
 
     private val audioManager: AudioManager? = context.getSystemService()
-    private var focusRequest: AudioFocusRequest? = null
+    // Held as Any: the request class does not exist on Android 7.1, which takes the listener form.
+    private var focusRequest: Any? = null
     // Audio focus is held for the whole speech BURST, refcounted per utterance. The old
     // per-utterance request/abandon pair broke on queued prompts: speak(B) overwrote A's
     // request (leaking it), then A's onDone abandoned B's — the driver's music snapped back
@@ -849,7 +850,14 @@ class VoiceGuide @Inject constructor(
         // is what actually reads as "ducked", without the pause-and-never-resume risk. (Duck DEPTH is set by
         // the OS/player and isn't tunable via the focus API; pause is the only thing deeper, and its resume
         // is unreliable — so continuous MAY_DUCK is the safe answer.)
-        val req = focusRequest ?: run {
+        if (android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.O) {
+            @Suppress("DEPRECATION")
+            focusHeld = am.requestAudioFocus(
+                focusListener, AudioManager.STREAM_MUSIC, AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK,
+            ) != AudioManager.AUDIOFOCUS_REQUEST_FAILED
+            return
+        }
+        val req = (focusRequest as? AudioFocusRequest) ?: run {
             val attrs = AudioAttributes.Builder()
                 .setUsage(AudioAttributes.USAGE_ASSISTANCE_NAVIGATION_GUIDANCE)
                 .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
@@ -868,7 +876,12 @@ class VoiceGuide @Inject constructor(
     private fun abandonFocus() {
         focusHeld = false
         val am = audioManager ?: return
-        focusRequest?.let { am.abandonAudioFocusRequest(it) }
+        if (android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.O) {
+            @Suppress("DEPRECATION")
+            am.abandonAudioFocus(focusListener)
+            return
+        }
+        (focusRequest as? AudioFocusRequest)?.let { am.abandonAudioFocusRequest(it) }
         focusRequest = null
     }
 

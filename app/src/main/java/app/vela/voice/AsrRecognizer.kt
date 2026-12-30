@@ -110,13 +110,20 @@ class AsrRecognizer @Inject constructor(
     }
 
     private val audioManager by lazy { context.getSystemService(Context.AUDIO_SERVICE) as? AudioManager }
-    @Volatile private var focusRequest: AudioFocusRequest? = null
+    // Held as Any: the request class does not exist on Android 7.1, which takes the listener form.
+    @Volatile private var focusRequest: Any? = null
+    private val legacyFocus = AudioManager.OnAudioFocusChangeListener { }
 
     /** Take TRANSIENT audio focus so whatever is playing (music, a podcast) pauses while we listen,
      *  the way a phone assistant does - `AUDIOFOCUS_GAIN_TRANSIENT` (not `_MAY_DUCK`) makes media
      *  players pause rather than just duck. Abandoned in [abandonAudioFocus] the moment we stop. */
     private fun requestAudioFocus() {
         val am = audioManager ?: return
+        if (android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.O) {
+            @Suppress("DEPRECATION")
+            runCatching { am.requestAudioFocus(legacyFocus, AudioManager.STREAM_MUSIC, AudioManager.AUDIOFOCUS_GAIN_TRANSIENT) }
+            return
+        }
         val req = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT)
             .setAudioAttributes(
                 AudioAttributes.Builder()
@@ -132,7 +139,12 @@ class AsrRecognizer @Inject constructor(
     /** Give focus back so the paused music resumes right after the utterance. */
     private fun abandonAudioFocus() {
         val am = audioManager ?: return
-        focusRequest?.let { req -> runCatching { am.abandonAudioFocusRequest(req) } }
+        if (android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.O) {
+            @Suppress("DEPRECATION")
+            runCatching { am.abandonAudioFocus(legacyFocus) }
+            return
+        }
+        (focusRequest as? AudioFocusRequest)?.let { req -> runCatching { am.abandonAudioFocusRequest(req) } }
         focusRequest = null
     }
 

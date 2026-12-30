@@ -31,7 +31,7 @@ android {
         // an app the account once installed from Play, to learn whether Android Auto's check is
         // Play's library record alone or also the signing certificate. Never a shipped path.
         applicationId = (project.findProperty("appId") as String?)?.takeIf { it.isNotBlank() } ?: "it.ortix.mappe"
-        minSdk = 26
+        minSdk = 25 // Ortix Mappe: Android 7.1 (docs/ORTIX.md)
         targetSdk = 35
         // Overridable from CI: -PappVersionCode / -PappVersionName (ci.yml derives them from the
         // run number: 0.5.<run> / (2000+run)*10 since 2026-09-23 (0.4.<run> until 2026-10-08), the last digit being the chip
@@ -207,6 +207,7 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+        isCoreLibraryDesugaringEnabled = true // java.time on Android 7.1
     }
     buildFeatures {
         compose = true
@@ -285,6 +286,7 @@ dependencies {
     implementation(libs.androidx.material3)
     implementation(libs.androidx.navigation.compose)
 
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
     implementation(libs.hilt.android)
     implementation(libs.hilt.navigation.compose)
     ksp(libs.hilt.compiler)

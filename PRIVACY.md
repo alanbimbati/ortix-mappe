@@ -24,8 +24,8 @@ Un collegamento aperto nel browser esce dall'app e segue le regole del browser.
 Posizione, cronologia di ricerche e luoghi, viaggi registrati, mappe scaricate e copie di sicurezza.
 L'app non partecipa al backup di Android.
 
-Ortix Moto, e nessun'altra app, può leggere le mappe scaricate, i caratteri, i simboli e lo stile della mappa,
-in sola lettura e senza uscire dal telefono. Ortix Mappe riconosce Moto dal nome del pacchetto e dalla firma. Non
+Ortix Moto, e nessun'altra app, può leggere le mappe scaricate, le aree salvate, le zone della mappa già
+guardate, i file con semafori, stop e autovelox fissi delle regioni, i caratteri, i simboli e lo stile della mappa, in sola lettura e senza uscire dal telefono. Ortix Mappe riconosce Moto dal nome del pacchetto e dalla firma. Non
 le dà posizione, ricerche, preferiti o civici.
 
 ## La cartella condivisa

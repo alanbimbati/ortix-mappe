@@ -1,5 +1,7 @@
 package app.vela.car
 
+import app.vela.core.location.bearingAccuracyOrNull
+import app.vela.core.location.speedAccuracyOrNull
 import android.content.Intent
 import android.net.Uri
 import androidx.car.app.CarContext
@@ -134,9 +136,9 @@ class VelaCarSession(private val deps: CarDeps) : Session(), DefaultLifecycleObs
         val tSec = (if (loc.elapsedRealtimeNanos != 0L) loc.elapsedRealtimeNanos else loc.time * 1_000_000L) / 1e9
         val take = app.vela.core.location.GuidanceFix.take(
             LatLng(loc.latitude, loc.longitude), tSec, acc, sp,
-            if (loc.hasSpeedAccuracy()) loc.speedAccuracyMetersPerSecond.toDouble() else null,
+            loc.speedAccuracyOrNull()?.toDouble(),
             if (loc.hasBearing()) loc.bearing.toDouble() else null,
-            if (loc.hasBearingAccuracy()) loc.bearingAccuracyDegrees.toDouble() else null,
+            loc.bearingAccuracyOrNull()?.toDouble(),
             still,
         )
         if (!take.fresh) return

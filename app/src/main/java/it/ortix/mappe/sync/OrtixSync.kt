@@ -1,5 +1,6 @@
 package it.ortix.mappe.sync
 
+import it.ortix.centro.CentroOrtix
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -41,6 +42,8 @@ object OrtixSync {
         val riavvia: Boolean = false,
         /** Cresce quando i dati del telefono sono cambiati da qui: chi li mostra li rilegge. */
         val versione: Int = 0,
+        /** Ortix c'è e non ha ancora dato la cartella: va proposta, una volta sola. */
+        val proponi: Boolean = false,
     )
 
     private val _stato = MutableStateFlow(Stato())
@@ -53,9 +56,38 @@ object OrtixSync {
 
     fun avvia(c: Context) {
         val p = pref(c)
-        val u = p.getString("cartella", null)?.let(Uri::parse)
+        val u = p.getString("cartella", null)?.takeIf { it.isNotEmpty() }?.let(Uri::parse)
         _stato.update { it.copy(cartella = u?.let(::nome), ultima = p.getLong("ultima", 0), annullabile = p.getString("annulla", null)) }
         if (u != null) scope.launch { runCatching { _stato.update { it.copy(conflitti = motore(c).conflitti()) } } }
+    }
+
+    /**
+     * La cartella predefinita: se non ne è stata scelta una, si usa quella che Ortix ha dato a
+     * quest'app (`Ortix/Mappe`). I dati del telefono restano dove sono e si uniscono ai suoi file.
+     * Se Ortix c'è ma non l'ha ancora data, chiede di proporla ([Stato.proponi]).
+     */
+    fun daOrtix(c: Context) {
+        val app = c.applicationContext
+        if (pref(app).contains("cartella")) return
+        scope.launch {
+            val centro = CentroOrtix(app)
+            val s = centro.stato()
+            val passo = Predefinita.passo(
+                scelta = pref(app).contains("cartella"), ortix = s.disponibile, assegnata = s.assegnata,
+                proposta = pref(app).getBoolean("ortix_proposta", false),
+            )
+            when (passo) {
+                Predefinita.Passo.NIENTE -> Unit
+                Predefinita.Passo.PROPONI -> _stato.update { it.copy(proponi = true) }
+                Predefinita.Passo.ADOTTA -> centro.accesso(s)?.uri?.let { scegli(app, it) }
+            }
+        }
+    }
+
+    /** La proposta è stata vista: non si ripete. */
+    fun proposta(c: Context) {
+        pref(c.applicationContext).edit().putBoolean("ortix_proposta", true).apply()
+        _stato.update { it.copy(proponi = false) }
     }
 
     fun scegli(c: Context, u: Uri) {
@@ -76,10 +108,11 @@ object OrtixSync {
         val app = c.applicationContext
         scope.launch {
             uno.withLock {
-                pref(app).getString("cartella", null)?.let { u ->
+                pref(app).getString("cartella", null)?.takeIf { it.isNotEmpty() }?.let { u ->
                     runCatching { app.contentResolver.releasePersistableUriPermission(Uri.parse(u), Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION) }
                 }
-                pref(app).edit().remove("cartella").remove("ultima").remove("annulla").apply()
+                // Chi scollega non riceve di nuovo la cartella di Ortix da sola: resta la scelta a mano.
+                pref(app).edit().remove("ultima").remove("annulla").putString("cartella", "").putBoolean("ortix_proposta", true).apply()
                 File(privata(app), "stato.json").delete()
                 _stato.update { Stato(versione = it.versione, riavvia = it.riavvia) }
             }
@@ -90,7 +123,7 @@ object OrtixSync {
         val app = c.applicationContext
         scope.launch {
             uno.withLock {
-                val u = pref(app).getString("cartella", null)?.let(Uri::parse) ?: return@withLock
+                val u = pref(app).getString("cartella", null)?.takeIf { it.isNotEmpty() }?.let(Uri::parse) ?: return@withLock
                 _stato.update { it.copy(inCorso = true, errore = null) }
                 try {
                     val dove = CartellaSaf(app.contentResolver, u)
@@ -135,7 +168,11 @@ object OrtixSync {
     }
 
     /** «primary:Syncthing/Mappe» come «Syncthing/Mappe». */
-    private fun nome(u: Uri): String = runCatching { DocumentsContract.getTreeDocumentId(u).substringAfter(':').ifEmpty { "/" } }.getOrDefault("?")
+    private fun nome(u: Uri): String = runCatching {
+        // La cartella data da Ortix ha per documento il nome dell'app e nessun percorso.
+        if (u.authority?.startsWith(CentroOrtix.PACCHETTO) == true) return@runCatching "Ortix/Mappe"
+        DocumentsContract.getTreeDocumentId(u).substringAfter(':').ifEmpty { "/" }
+    }.getOrDefault("?")
 }
 
 private class MemoriaFile(private val dir: File) : Memoria {

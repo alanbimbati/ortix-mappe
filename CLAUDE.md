@@ -162,7 +162,7 @@ addresses and "checked on a drive to X" notes add up to where the developer live
 - A fresh clone needs the vendored binaries first (OsmAnd router jars, the Cronet AAR, the
   sherpa-onnx AAR). `docs/BUILDING.md` lists them.
 - Toolchain versions are in `gradle/libs.versions.toml` and `gradle.properties`. compileSdk
-  37, targetSdk 35, minSdk 26, Java 17. AGP 9 builds Kotlin in: there is no
+  37, targetSdk 35, minSdk 25 (`docs/ORTIX.md`, Android 7.1), Java 17. AGP 9 builds Kotlin in: there is no
   `org.jetbrains.kotlin.android` plugin and no `kotlinOptions`.
 - Do not take core-ktx 1.19, navigation-compose 2.10 or hilt-navigation-compose 1.4 in
   passing. They pull Compose from 1.7 to 1.10 across the app, which is its own job.
@@ -374,7 +374,8 @@ signed file the app fetches at launch (SPEC 11).
   with for its whole life (it handles rotation and picture-in-picture itself), and a context made
   from another configuration context drops the first one's override.
 - The 12 or 24 hour clock is a device setting, not the locale. Use `Clock24` / `ClockFormat`.
-- `InputStream.readNBytes` is API 33. minSdk is 26.
+- `InputStream.readNBytes` is API 33. minSdk is 25: a call from API 26 on needs a version check
+  with the older form beside it (`:app:lintDebug` lists them as `NewApi`).
 - An early `return@forEachIndexed` inside a composable lambda can crash the Compose compiler.
 - `withTimeoutOrNull` only interrupts at a suspension point. A blocking socket read or the
   offline router's native compute outlives it. Run those on an unstructured scope so the

@@ -80,6 +80,7 @@ internal fun PaginaSync(onBack: () -> Unit, riavvia: () -> Unit) {
                 Row { Azione(testo("Unisci ora", "Merge now"), primo, forte = true) { OrtixSync.sincronizza(c) }; Azione(testo("Scollega", "Disconnect")) { scollega = true } }
             }
         }
+        StatoOrtix()
         if (s.riavvia) SettingsGroup {
             Riga(testo("Impostazioni aggiornate", "Settings updated"), testo("Valgono dal prossimo avvio.", "They apply from the next launch."))
             Azione(testo("Riavvia l'app", "Restart the app"), onClick = riavvia)

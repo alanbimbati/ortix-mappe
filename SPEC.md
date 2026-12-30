@@ -2483,6 +2483,15 @@ REJOIN_FIXES           2   fixes in a row on the line before a left route is fol
   asked for, nothing of the track goes to any server, the directions do not open. The line is drawn
   as below and framed whole, and a sheet with the track's name sits on its first point
   (`docs/PONTE.md`). While a drive is running the file is ignored.
+- Map bridge (`it.ortix.mappe.ponte`, contract version 1, `docs/PONTE.md`): a read-only provider
+  in its own `:ponte` process for Ortix Moto. `/regioni` lists the basemap archives
+  (`copertura` `regione`), the saved areas (`area`) and the browsing cache (`guardata`), the last
+  two written as PMTiles from `mbgl-offline.db` into `cache/ponte/salvate`, at most 80,000 tiles
+  each, the most recently used. The `guardata` rectangle covers its tiles of zoom 10 and up.
+  `/strada` lists the road-features files on the phone (`files/roadfeatures/<id>.bin`, with the
+  box from `<id>.box`) and `/strada/<id>` opens one, for the fixed speed cameras.
+- A region's map alone (Offline maps) downloads only the basemap archive, the glyph pack, the
+  world archive and the region's road-features file; away from unmetered Wi-Fi or Ethernet it asks first with the size.
 - A shown track lives in the process and is not saved. It leaves the map when its sheet closes or
   another place takes the sheet.
 - The matching and riding described below (`TrackRide.start`) stay in the code and in its tests;
@@ -13531,7 +13540,8 @@ and in `location-guard.yml`.
 
 - Toolchain: AGP 9.4.1 (Kotlin built in, no `kotlin-android` plugin), Kotlin 2.4.20, KSP 2.3.12,
   Gradle 9.8.0, Hilt 2.60.1, OkHttp 5.5.0, MapLibre 13.6.1, Compose, Java 17, compileSdk 37 in
-  every module, targetSdk 35, minSdk 26, a version catalog, R8 in the `release` build type. The
+  every module, targetSdk 35, minSdk 25 with core library desugaring (Ortix Mappe; `docs/ORTIX.md`,
+  Android 7.1), a version catalog, R8 in the `release` build type. The
   root `build.gradle.kts` pins the build tools' own libraries, none of which is in the app. CI
   validates the Gradle wrapper jar.
 - Channels. Three repositories carry the app's releases, so that someone who stars or follows

@@ -130,6 +130,14 @@ object LockScreenNav {
         val activity = context.findActivity()
         val km = activity?.getSystemService(KeyguardManager::class.java)
         if (activity == null || km == null || !km.isKeyguardLocked) { action(); return }
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) {
+            // Android 7.1 has no dismiss request with a callback. The window flag asks for the
+            // unlock; with a secure lock the action waits for the next tap, after the unlock.
+            @Suppress("DEPRECATION")
+            activity.window.addFlags(WindowManager.LayoutParams.FLAG_DISMISS_KEYGUARD)
+            if (!km.isKeyguardSecure) action()
+            return
+        }
         km.requestDismissKeyguard(activity, object : KeyguardManager.KeyguardDismissCallback() {
             override fun onDismissSucceeded() = action()
         })

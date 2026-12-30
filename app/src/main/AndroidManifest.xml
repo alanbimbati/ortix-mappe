@@ -42,6 +42,8 @@
     <queries>
         <!-- Ortix: the map bridge reads the caller's certificate. -->
         <package android:name="com.velocitrack.app" />
+        <!-- Ortix, per lo stato di Syncthing della cartella condivisa. -->
+        <package android:name="it.ortix.file" />
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE" />
         </intent>
@@ -77,6 +79,7 @@
         <provider
             android:name="it.ortix.mappe.ponte.PonteProvider"
             android:authorities="it.ortix.mappe.ponte"
+            android:process=":ponte"
             android:exported="true"
             tools:ignore="ExportedContentProvider" />
 

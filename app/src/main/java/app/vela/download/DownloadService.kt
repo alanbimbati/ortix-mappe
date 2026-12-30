@@ -75,9 +75,11 @@ class DownloadService : Service() {
         val nm = getSystemService(NotificationManager::class.java)
         // Made again each time, so its name follows the app's language (creating an existing
         // channel only updates its name).
-        nm.createNotificationChannel(
-            NotificationChannel(CHANNEL_ID, getString(R.string.download_notif_channel), NotificationManager.IMPORTANCE_LOW),
-        )
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            nm.createNotificationChannel(
+                NotificationChannel(CHANNEL_ID, getString(R.string.download_notif_channel), NotificationManager.IMPORTANCE_LOW),
+            )
+        }
         return NotificationCompat.Builder(this, CHANNEL_ID)
             .setSmallIcon(android.R.drawable.stat_sys_download)
             .setContentTitle(getString(R.string.download_notif_title, labels.joinToString(", ")))
@@ -116,7 +118,7 @@ class DownloadService : Service() {
             // background - the download itself never depends on the poke landing.
             runCatching {
                 val any = synchronized(active) { active.isNotEmpty() }
-                if (any) context.startForegroundService(intent) else context.startService(intent)
+                if (any) androidx.core.content.ContextCompat.startForegroundService(context, intent) else context.startService(intent)
             }.onFailure { Log.w(TAG, "service poke failed", it) }
         }
     }

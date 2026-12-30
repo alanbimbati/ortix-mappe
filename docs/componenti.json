@@ -8,5 +8,7 @@
   {"nome": "Vazirmatn", "versione": "copia inclusa in Vela", "github": "rastikerdar/vazirmatn", "licenza": "OFL-1.1"},
   {"nome": "Stile Liberty di OpenFreeMap (OpenMapTiles)", "versione": "copia inclusa in Vela", "github": "hyperknot/openfreemap-styles", "licenza": "BSD-3-Clause, disegno CC-BY-4.0"},
   {"nome": "Elenco e confini dei Comuni italiani, Istat", "versione": "2026", "github": "", "licenza": "CC-BY-4.0"},
-  {"nome": "Telecamere, pedaggi e contorni delle regioni inclusi in Vela", "versione": "81929a85", "github": "PimpinPumpkin/Vela", "licenza": "ODbL-1.0 per la parte da OpenStreetMap"}
+  {"nome": "Telecamere, pedaggi e contorni delle regioni inclusi in Vela", "versione": "81929a85", "github": "PimpinPumpkin/Vela", "licenza": "ODbL-1.0 per la parte da OpenStreetMap"},
+  {"nome": "desugar_jdk_libs (librerie Java per Android 7.1)", "versione": "2.1.5", "github": "google/desugar_jdk_libs", "licenza": "GPL-2.0 con Classpath Exception"},
+  {"nome": "Client del centro di Ortix (CentroOrtix.kt)", "versione": "0.9.0", "github": "", "licenza": "GPL-3.0"}
 ]
